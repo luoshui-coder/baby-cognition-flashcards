@@ -6,3 +6,5 @@ coverage/
 *.fileloc
 .env*
 !.env.example
+.vercel
+.env*.local

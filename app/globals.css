@@ -1,1 +1,85 @@
 @import "tailwindcss";
+
+:root {
+  --baby-ink: #233348;
+  --baby-muted: #68758a;
+  --baby-cream: #fff8ec;
+  --baby-paper: #fffdf7;
+  --baby-sky: #68c8ff;
+  --baby-leaf: #7bcf8e;
+  --baby-sun: #ffd166;
+  --baby-coral: #ff7a6b;
+  --baby-blue-shadow: #2f9bd2;
+  --baby-coral-shadow: #d95446;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--baby-cream);
+  color: var(--baby-ink);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+  font-family: ui-rounded, "Hiragino Maru Gothic ProN", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  font-feature-settings: "kern";
+}
+
+button,
+label,
+input {
+  font: inherit;
+}
+
+button,
+[role="button"] {
+  touch-action: manipulation;
+}
+
+button:focus-visible,
+input:focus-visible,
+label:focus-within {
+  outline: 4px solid rgba(47, 155, 210, 0.45);
+  outline-offset: 4px;
+}
+
+::selection {
+  background: rgba(255, 209, 102, 0.5);
+}
+
+.baby-stage {
+  background:
+    radial-gradient(circle at 12% 18%, rgba(255, 209, 102, 0.45), transparent 26rem),
+    radial-gradient(circle at 88% 14%, rgba(104, 200, 255, 0.38), transparent 24rem),
+    linear-gradient(135deg, #fff8ec 0%, #eef9ff 48%, #fff3e5 100%);
+}
+
+.baby-pattern {
+  background-image:
+    linear-gradient(rgba(35, 51, 72, 0.05) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(35, 51, 72, 0.05) 2px, transparent 2px);
+  background-size: 42px 42px;
+  mask-image: linear-gradient(to bottom, black 0%, transparent 76%);
+}
+
+.baby-word {
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

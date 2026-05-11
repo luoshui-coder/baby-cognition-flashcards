@@ -1,0 +1,615 @@
+{
+  "generatedAt": "2026-05-10T12:28:58.829Z",
+  "config": {
+    "model": "mimo-v2.5-tts",
+    "voice": "冰糖",
+    "stylePrompt": "请用柔和、亲切、富有童趣的中文普通话朗读。语速自然偏轻快，停顿自然，不要刻意拖长尾音，像正常人说话一样流畅。像幼儿园老师面对宝宝认知闪卡一样，温暖、清楚、轻快。只朗读目标文本，不添加额外说明。",
+    "format": "wav"
+  },
+  "entries": {
+    "欢迎来到宝宝认知世界！": {
+      "fingerprint": "5c125746ebc54cb4",
+      "path": "/audio/5c125746ebc54cb4.wav"
+    },
+    "挖掘机": {
+      "fingerprint": "890dade1a5c08537",
+      "path": "/audio/890dade1a5c08537.wav"
+    },
+    "火车": {
+      "fingerprint": "cd9b0876c9cd3914",
+      "path": "/audio/cd9b0876c9cd3914.wav"
+    },
+    "飞机": {
+      "fingerprint": "a0fc8d49220eac56",
+      "path": "/audio/a0fc8d49220eac56.wav"
+    },
+    "公交车": {
+      "fingerprint": "577cf19716f05082",
+      "path": "/audio/577cf19716f05082.wav"
+    },
+    "小汽车": {
+      "fingerprint": "daa3339305d823d6",
+      "path": "/audio/daa3339305d823d6.wav"
+    },
+    "消防车": {
+      "fingerprint": "2a249af8950e339b",
+      "path": "/audio/2a249af8950e339b.wav"
+    },
+    "救护车": {
+      "fingerprint": "b8dcdd7f296b23b6",
+      "path": "/audio/b8dcdd7f296b23b6.wav"
+    },
+    "警车": {
+      "fingerprint": "7bf93608c68b4f07",
+      "path": "/audio/7bf93608c68b4f07.wav"
+    },
+    "自行车": {
+      "fingerprint": "f90de1c4e6a0feb2",
+      "path": "/audio/f90de1c4e6a0feb2.wav"
+    },
+    "轮船": {
+      "fingerprint": "a215aa40afdf2e51",
+      "path": "/audio/a215aa40afdf2e51.wav"
+    },
+    "地铁": {
+      "fingerprint": "7117647a841dac13",
+      "path": "/audio/7117647a841dac13.wav"
+    },
+    "拖拉机": {
+      "fingerprint": "653e6b4e0567e541",
+      "path": "/audio/653e6b4e0567e541.wav"
+    },
+    "直升机": {
+      "fingerprint": "cf3b47e2a4fe6df9",
+      "path": "/audio/cf3b47e2a4fe6df9.wav"
+    },
+    "摩托车": {
+      "fingerprint": "79c13698bef830d4",
+      "path": "/audio/79c13698bef830d4.wav"
+    },
+    "卡车": {
+      "fingerprint": "68b18dcf129ebe18",
+      "path": "/audio/68b18dcf129ebe18.wav"
+    },
+    "帆船": {
+      "fingerprint": "93a7cfd80fdf14d9",
+      "path": "/audio/93a7cfd80fdf14d9.wav"
+    },
+    "高铁": {
+      "fingerprint": "164cda1101bc28ec",
+      "path": "/audio/164cda1101bc28ec.wav"
+    },
+    "热气球": {
+      "fingerprint": "a9ba2d6a66d7219b",
+      "path": "/audio/a9ba2d6a66d7219b.wav"
+    },
+    "潜水艇": {
+      "fingerprint": "162067343acdfeac",
+      "path": "/audio/162067343acdfeac.wav"
+    },
+    "吊车": {
+      "fingerprint": "c7f6c7775f34a588",
+      "path": "/audio/c7f6c7775f34a588.wav"
+    },
+    "房车": {
+      "fingerprint": "fe828950472923d5",
+      "path": "/audio/fe828950472923d5.wav"
+    },
+    "小狗": {
+      "fingerprint": "2eb5e0a7c91c6f67",
+      "path": "/audio/2eb5e0a7c91c6f67.wav"
+    },
+    "小猫": {
+      "fingerprint": "a46a680e9985d142",
+      "path": "/audio/a46a680e9985d142.wav"
+    },
+    "大老虎": {
+      "fingerprint": "7e166f5b88fcbead",
+      "path": "/audio/7e166f5b88fcbead.wav"
+    },
+    "小鸭子": {
+      "fingerprint": "57aea62e172ab57f",
+      "path": "/audio/57aea62e172ab57f.wav"
+    },
+    "狮子": {
+      "fingerprint": "fa3628940fa816e7",
+      "path": "/audio/fa3628940fa816e7.wav"
+    },
+    "大象": {
+      "fingerprint": "67da3c77d46c4341",
+      "path": "/audio/67da3c77d46c4341.wav"
+    },
+    "长颈鹿": {
+      "fingerprint": "cb4b5ae0370c9499",
+      "path": "/audio/cb4b5ae0370c9499.wav"
+    },
+    "猴子": {
+      "fingerprint": "5091b21f78dbeca0",
+      "path": "/audio/5091b21f78dbeca0.wav"
+    },
+    "兔子": {
+      "fingerprint": "95a35cd64529a724",
+      "path": "/audio/95a35cd64529a724.wav"
+    },
+    "熊猫": {
+      "fingerprint": "e531d9e4af3dc7bf",
+      "path": "/audio/e531d9e4af3dc7bf.wav"
+    },
+    "斑马": {
+      "fingerprint": "6952783650cb8f91",
+      "path": "/audio/6952783650cb8f91.wav"
+    },
+    "企鹅": {
+      "fingerprint": "07546199d0d74ea2",
+      "path": "/audio/07546199d0d74ea2.wav"
+    },
+    "小猪": {
+      "fingerprint": "f817200690f781a5",
+      "path": "/audio/f817200690f781a5.wav"
+    },
+    "小牛": {
+      "fingerprint": "33192d3c0aca89cb",
+      "path": "/audio/33192d3c0aca89cb.wav"
+    },
+    "小马": {
+      "fingerprint": "78948593fa69f903",
+      "path": "/audio/78948593fa69f903.wav"
+    },
+    "蝴蝶": {
+      "fingerprint": "d7162fbf82f74dd0",
+      "path": "/audio/d7162fbf82f74dd0.wav"
+    },
+    "乌龟": {
+      "fingerprint": "2a55665217ca6239",
+      "path": "/audio/2a55665217ca6239.wav"
+    },
+    "小鸟": {
+      "fingerprint": "ab06be9c516068dc",
+      "path": "/audio/ab06be9c516068dc.wav"
+    },
+    "小羊": {
+      "fingerprint": "6ed0887255a891e1",
+      "path": "/audio/6ed0887255a891e1.wav"
+    },
+    "青蛙": {
+      "fingerprint": "f72b6071bf467ce9",
+      "path": "/audio/f72b6071bf467ce9.wav"
+    },
+    "松鼠": {
+      "fingerprint": "37911938b53ae93d",
+      "path": "/audio/37911938b53ae93d.wav"
+    },
+    "蜗牛": {
+      "fingerprint": "69553bf1f708d452",
+      "path": "/audio/69553bf1f708d452.wav"
+    },
+    "狐狸": {
+      "fingerprint": "fdbfee5ec071c4c6",
+      "path": "/audio/fdbfee5ec071c4c6.wav"
+    },
+    "爸爸": {
+      "fingerprint": "01c8a92f32962d67",
+      "path": "/audio/01c8a92f32962d67.wav"
+    },
+    "妈妈": {
+      "fingerprint": "915a6cabb5668bcf",
+      "path": "/audio/915a6cabb5668bcf.wav"
+    },
+    "爷爷": {
+      "fingerprint": "280c4f8089370464",
+      "path": "/audio/280c4f8089370464.wav"
+    },
+    "奶奶": {
+      "fingerprint": "651aaf1a74b22568",
+      "path": "/audio/651aaf1a74b22568.wav"
+    },
+    "叔叔": {
+      "fingerprint": "5bd78e799b7bfa1e",
+      "path": "/audio/5bd78e799b7bfa1e.wav"
+    },
+    "阿姨": {
+      "fingerprint": "ba0f5ad449cc9f71",
+      "path": "/audio/ba0f5ad449cc9f71.wav"
+    },
+    "哥哥": {
+      "fingerprint": "a06b484753e0a1fa",
+      "path": "/audio/a06b484753e0a1fa.wav"
+    },
+    "姐姐": {
+      "fingerprint": "ee3fee091497be15",
+      "path": "/audio/ee3fee091497be15.wav"
+    },
+    "弟弟": {
+      "fingerprint": "8e92e2c8389d283b",
+      "path": "/audio/8e92e2c8389d283b.wav"
+    },
+    "妹妹": {
+      "fingerprint": "05d28287b4a1e0ee",
+      "path": "/audio/05d28287b4a1e0ee.wav"
+    },
+    "宝宝": {
+      "fingerprint": "485a44822ea461fd",
+      "path": "/audio/485a44822ea461fd.wav"
+    },
+    "外公": {
+      "fingerprint": "05a50bd9de752866",
+      "path": "/audio/05a50bd9de752866.wav"
+    },
+    "外婆": {
+      "fingerprint": "36e3a2ec168e3c2b",
+      "path": "/audio/36e3a2ec168e3c2b.wav"
+    },
+    "老师": {
+      "fingerprint": "7d30c69d1c7e3c29",
+      "path": "/audio/7d30c69d1c7e3c29.wav"
+    },
+    "医生": {
+      "fingerprint": "78c798f318bd1d5d",
+      "path": "/audio/78c798f318bd1d5d.wav"
+    },
+    "警察": {
+      "fingerprint": "ff03ebfef5319637",
+      "path": "/audio/ff03ebfef5319637.wav"
+    },
+    "姑姑": {
+      "fingerprint": "1fc0368bde546f81",
+      "path": "/audio/1fc0368bde546f81.wav"
+    },
+    "舅舅": {
+      "fingerprint": "d755c74759dfdc88",
+      "path": "/audio/d755c74759dfdc88.wav"
+    },
+    "厨师": {
+      "fingerprint": "2305f4fa8e580393",
+      "path": "/audio/2305f4fa8e580393.wav"
+    },
+    "司机": {
+      "fingerprint": "497f93aaf4d88152",
+      "path": "/audio/497f93aaf4d88152.wav"
+    },
+    "邮递员": {
+      "fingerprint": "c98f7bcfde83dc02",
+      "path": "/audio/c98f7bcfde83dc02.wav"
+    },
+    "脑袋": {
+      "fingerprint": "6b3e2a75e5b186bb",
+      "path": "/audio/6b3e2a75e5b186bb.wav"
+    },
+    "头发": {
+      "fingerprint": "5957304994243dc9",
+      "path": "/audio/5957304994243dc9.wav"
+    },
+    "眼睛": {
+      "fingerprint": "80f51b2665b1d61a",
+      "path": "/audio/80f51b2665b1d61a.wav"
+    },
+    "眉毛": {
+      "fingerprint": "e570f183e47bc360",
+      "path": "/audio/e570f183e47bc360.wav"
+    },
+    "鼻子": {
+      "fingerprint": "879e8d87a40607dc",
+      "path": "/audio/879e8d87a40607dc.wav"
+    },
+    "嘴巴": {
+      "fingerprint": "6341ed06a0110121",
+      "path": "/audio/6341ed06a0110121.wav"
+    },
+    "牙齿": {
+      "fingerprint": "637c2a18b4b3a3b9",
+      "path": "/audio/637c2a18b4b3a3b9.wav"
+    },
+    "耳朵": {
+      "fingerprint": "c4e5d4a75b0f6308",
+      "path": "/audio/c4e5d4a75b0f6308.wav"
+    },
+    "小手": {
+      "fingerprint": "e905ca6f8f0ebcae",
+      "path": "/audio/e905ca6f8f0ebcae.wav"
+    },
+    "小脚": {
+      "fingerprint": "0ad73e079cb92f5b",
+      "path": "/audio/0ad73e079cb92f5b.wav"
+    },
+    "舌头": {
+      "fingerprint": "983f285f375bc746",
+      "path": "/audio/983f285f375bc746.wav"
+    },
+    "肚子": {
+      "fingerprint": "c77f02849ef68c3c",
+      "path": "/audio/c77f02849ef68c3c.wav"
+    },
+    "腿": {
+      "fingerprint": "bee532d252d6bed1",
+      "path": "/audio/bee532d252d6bed1.wav"
+    },
+    "胳膊": {
+      "fingerprint": "a18bec8b0665c7d8",
+      "path": "/audio/a18bec8b0665c7d8.wav"
+    },
+    "手指": {
+      "fingerprint": "ac2184c1a36ccd38",
+      "path": "/audio/ac2184c1a36ccd38.wav"
+    },
+    "脚趾": {
+      "fingerprint": "fa31fa7200bcbbb4",
+      "path": "/audio/fa31fa7200bcbbb4.wav"
+    },
+    "膝盖": {
+      "fingerprint": "819bfe39f9261710",
+      "path": "/audio/819bfe39f9261710.wav"
+    },
+    "肩膀": {
+      "fingerprint": "e8a973c7992dbd44",
+      "path": "/audio/e8a973c7992dbd44.wav"
+    },
+    "脖子": {
+      "fingerprint": "6325ec64cc7c9656",
+      "path": "/audio/6325ec64cc7c9656.wav"
+    },
+    "后背": {
+      "fingerprint": "630a2c43704f5a5a",
+      "path": "/audio/630a2c43704f5a5a.wav"
+    },
+    "数字 0": {
+      "fingerprint": "d9bf86c9469a0015",
+      "path": "/audio/d9bf86c9469a0015.wav"
+    },
+    "数字 1": {
+      "fingerprint": "5ecbb991758d1eab",
+      "path": "/audio/5ecbb991758d1eab.wav"
+    },
+    "数字 2": {
+      "fingerprint": "de70f43a95781f77",
+      "path": "/audio/de70f43a95781f77.wav"
+    },
+    "数字 3": {
+      "fingerprint": "f78f0ed6a003c9cc",
+      "path": "/audio/f78f0ed6a003c9cc.wav"
+    },
+    "数字 4": {
+      "fingerprint": "af36cfa54f6750db",
+      "path": "/audio/af36cfa54f6750db.wav"
+    },
+    "数字 5": {
+      "fingerprint": "e54735e12467c1a4",
+      "path": "/audio/e54735e12467c1a4.wav"
+    },
+    "数字 6": {
+      "fingerprint": "df05b4b947b33cff",
+      "path": "/audio/df05b4b947b33cff.wav"
+    },
+    "数字 7": {
+      "fingerprint": "de58f47e382d2cab",
+      "path": "/audio/de58f47e382d2cab.wav"
+    },
+    "数字 8": {
+      "fingerprint": "09a06b359a65f54b",
+      "path": "/audio/09a06b359a65f54b.wav"
+    },
+    "数字 9": {
+      "fingerprint": "3829657e38847904",
+      "path": "/audio/3829657e38847904.wav"
+    },
+    "数字 10": {
+      "fingerprint": "3ad6ca4170ace896",
+      "path": "/audio/3ad6ca4170ace896.wav"
+    },
+    "数字 11": {
+      "fingerprint": "cb2300ed65eae00b",
+      "path": "/audio/cb2300ed65eae00b.wav"
+    },
+    "数字 12": {
+      "fingerprint": "e9c0e9b02d47c34b",
+      "path": "/audio/e9c0e9b02d47c34b.wav"
+    },
+    "数字 13": {
+      "fingerprint": "2f70f1de9e6a9fa5",
+      "path": "/audio/2f70f1de9e6a9fa5.wav"
+    },
+    "数字 14": {
+      "fingerprint": "32c2984712caa75c",
+      "path": "/audio/32c2984712caa75c.wav"
+    },
+    "数字 15": {
+      "fingerprint": "7700ad3b894d85ce",
+      "path": "/audio/7700ad3b894d85ce.wav"
+    },
+    "数字 16": {
+      "fingerprint": "907cb015f35d7d02",
+      "path": "/audio/907cb015f35d7d02.wav"
+    },
+    "数字 17": {
+      "fingerprint": "20d56e29de924171",
+      "path": "/audio/20d56e29de924171.wav"
+    },
+    "数字 18": {
+      "fingerprint": "d3e1bc6fd3623d8e",
+      "path": "/audio/d3e1bc6fd3623d8e.wav"
+    },
+    "数字 19": {
+      "fingerprint": "e932e7aca762d18c",
+      "path": "/audio/e932e7aca762d18c.wav"
+    },
+    "数字 20": {
+      "fingerprint": "1646ee52677b3bc0",
+      "path": "/audio/1646ee52677b3bc0.wav"
+    },
+    "苹果": {
+      "fingerprint": "8ce44766bfe0f188",
+      "path": "/audio/8ce44766bfe0f188.wav"
+    },
+    "香蕉": {
+      "fingerprint": "013bd318476f6216",
+      "path": "/audio/013bd318476f6216.wav"
+    },
+    "鸡蛋": {
+      "fingerprint": "02fd93bb3102861c",
+      "path": "/audio/02fd93bb3102861c.wav"
+    },
+    "牛奶": {
+      "fingerprint": "6f3d935b81addafd",
+      "path": "/audio/6f3d935b81addafd.wav"
+    },
+    "西瓜": {
+      "fingerprint": "bcc82b92ec0de8d2",
+      "path": "/audio/bcc82b92ec0de8d2.wav"
+    },
+    "草莓": {
+      "fingerprint": "d4525ce494c42525",
+      "path": "/audio/d4525ce494c42525.wav"
+    },
+    "面包": {
+      "fingerprint": "8c42b96965b5c622",
+      "path": "/audio/8c42b96965b5c622.wav"
+    },
+    "玉米": {
+      "fingerprint": "77438ead28441c99",
+      "path": "/audio/77438ead28441c99.wav"
+    },
+    "葡萄": {
+      "fingerprint": "bc16f9c67b310ab0",
+      "path": "/audio/bc16f9c67b310ab0.wav"
+    },
+    "橙子": {
+      "fingerprint": "b40dca3be80b7655",
+      "path": "/audio/b40dca3be80b7655.wav"
+    },
+    "蛋糕": {
+      "fingerprint": "1fd5a6ef165c38a8",
+      "path": "/audio/1fd5a6ef165c38a8.wav"
+    },
+    "米饭": {
+      "fingerprint": "3adca9e967f27266",
+      "path": "/audio/3adca9e967f27266.wav"
+    },
+    "面条": {
+      "fingerprint": "ee0bc7b0e9990099",
+      "path": "/audio/ee0bc7b0e9990099.wav"
+    },
+    "饼干": {
+      "fingerprint": "c7257fa90d45e61e",
+      "path": "/audio/c7257fa90d45e61e.wav"
+    },
+    "胡萝卜": {
+      "fingerprint": "d390b2da300bfe83",
+      "path": "/audio/d390b2da300bfe83.wav"
+    },
+    "桃子": {
+      "fingerprint": "380f6012f322a59f",
+      "path": "/audio/380f6012f322a59f.wav"
+    },
+    "披萨": {
+      "fingerprint": "f77eff3f723b38bd",
+      "path": "/audio/f77eff3f723b38bd.wav"
+    },
+    "汉堡": {
+      "fingerprint": "b5972677bfe06b0e",
+      "path": "/audio/b5972677bfe06b0e.wav"
+    },
+    "奶酪": {
+      "fingerprint": "be871bd7b202c63c",
+      "path": "/audio/be871bd7b202c63c.wav"
+    },
+    "樱桃": {
+      "fingerprint": "7cc0b29fece026fb",
+      "path": "/audio/7cc0b29fece026fb.wav"
+    },
+    "西红柿": {
+      "fingerprint": "374c05db34a0f8a6",
+      "path": "/audio/374c05db34a0f8a6.wav"
+    },
+    "太阳": {
+      "fingerprint": "403848b4a2db0657",
+      "path": "/audio/403848b4a2db0657.wav"
+    },
+    "月亮": {
+      "fingerprint": "8a9aaf4b55e34f12",
+      "path": "/audio/8a9aaf4b55e34f12.wav"
+    },
+    "云朵": {
+      "fingerprint": "a94f607fe78e9be4",
+      "path": "/audio/a94f607fe78e9be4.wav"
+    },
+    "下雨": {
+      "fingerprint": "86db41b5c499e74e",
+      "path": "/audio/86db41b5c499e74e.wav"
+    },
+    "下雪": {
+      "fingerprint": "68c47e0d7baad56f",
+      "path": "/audio/68c47e0d7baad56f.wav"
+    },
+    "大树": {
+      "fingerprint": "ac343418d5dfd2df",
+      "path": "/audio/ac343418d5dfd2df.wav"
+    },
+    "鲜花": {
+      "fingerprint": "e7008322527aadda",
+      "path": "/audio/e7008322527aadda.wav"
+    },
+    "床": {
+      "fingerprint": "a1e9f3457ec67757",
+      "path": "/audio/a1e9f3457ec67757.wav"
+    },
+    "椅子": {
+      "fingerprint": "8553d1408a2ecf0c",
+      "path": "/audio/8553d1408a2ecf0c.wav"
+    },
+    "杯子": {
+      "fingerprint": "0240d6dc11c68636",
+      "path": "/audio/0240d6dc11c68636.wav"
+    },
+    "星星": {
+      "fingerprint": "6779cf4b2d2643b7",
+      "path": "/audio/6779cf4b2d2643b7.wav"
+    },
+    "房子": {
+      "fingerprint": "160792488299ea59",
+      "path": "/audio/160792488299ea59.wav"
+    },
+    "衣服": {
+      "fingerprint": "571aa4006656819d",
+      "path": "/audio/571aa4006656819d.wav"
+    },
+    "裤子": {
+      "fingerprint": "245039c82973dd2a",
+      "path": "/audio/245039c82973dd2a.wav"
+    },
+    "鞋子": {
+      "fingerprint": "69d4902b44ad593e",
+      "path": "/audio/69d4902b44ad593e.wav"
+    },
+    "帽子": {
+      "fingerprint": "0cfbab462ee5db21",
+      "path": "/audio/0cfbab462ee5db21.wav"
+    },
+    "牙刷": {
+      "fingerprint": "69c4bc67453ac55b",
+      "path": "/audio/69c4bc67453ac55b.wav"
+    },
+    "浴缸": {
+      "fingerprint": "47278fd0525aba52",
+      "path": "/audio/47278fd0525aba52.wav"
+    },
+    "门": {
+      "fingerprint": "012ca3c56bfc5790",
+      "path": "/audio/012ca3c56bfc5790.wav"
+    },
+    "窗户": {
+      "fingerprint": "1b41dc73211aabf4",
+      "path": "/audio/1b41dc73211aabf4.wav"
+    },
+    "电视": {
+      "fingerprint": "8a16f0797bdbf541",
+      "path": "/audio/8a16f0797bdbf541.wav"
+    },
+    "沙发": {
+      "fingerprint": "064b5bdff6f61bcb",
+      "path": "/audio/064b5bdff6f61bcb.wav"
+    },
+    "书本": {
+      "fingerprint": "d6432df400e5723f",
+      "path": "/audio/d6432df400e5723f.wav"
+    }
+  }
+}

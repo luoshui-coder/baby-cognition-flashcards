@@ -8,11 +8,14 @@ export default function MouseTrail() {
   useEffect(() => {
     const canvas = canvasRef.current;
     if (!canvas) return;
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduceMotion) return;
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
 
     let particles: { x: number; y: number; size: number; life: number; maxLife: number; color: string; type: 'circle' | 'star' }[] = [];
     let animationFrameId: number;
+    let lastParticleAt = 0;
 
     const resize = () => {
       canvas.width = window.innerWidth;
@@ -23,8 +26,11 @@ export default function MouseTrail() {
 
     const colors = ['#FFD700', '#FF69B4', '#00BFFF', '#32CD32', '#FF4500', '#9370DB'];
 
-    const handleMouseMove = (e: MouseEvent) => {
-      // Add 1-2 particles per mouse move event
+    const handlePointerMove = (e: PointerEvent) => {
+      const now = performance.now();
+      if (now - lastParticleAt < 28) return;
+      lastParticleAt = now;
+      particles = particles.slice(-70);
       for (let i = 0; i < 2; i++) {
         particles.push({
           x: e.clientX + (Math.random() * 20 - 10),
@@ -37,7 +43,7 @@ export default function MouseTrail() {
         });
       }
     };
-    window.addEventListener('mousemove', handleMouseMove);
+    window.addEventListener('pointermove', handlePointerMove, { passive: true });
 
     const drawStar = (cx: number, cy: number, spikes: number, outerRadius: number, innerRadius: number, color: string, alpha: number) => {
       let rot = Math.PI / 2 * 3;
@@ -93,7 +99,7 @@ export default function MouseTrail() {
 
     return () => {
       window.removeEventListener('resize', resize);
-      window.removeEventListener('mousemove', handleMouseMove);
+      window.removeEventListener('pointermove', handlePointerMove);
       cancelAnimationFrame(animationFrameId);
     };
   }, []);

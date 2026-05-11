@@ -1,10 +1,12 @@
 # 宝宝认知启蒙 - AI 绘画提示词手册 (终极全量版)
 
-为了保持全书风格统一，建议统一使用 **Imagen 3** 模型，并采用 **3D 黏土风格 (3D Clay Style)**。
+为了保持全书风格统一，建议统一使用 **GPT Image 2** 模型，并采用 **3D 黏土风格 (3D Clay Style)**。
+
+生成静态卡片图片时，统一使用 `gpt-image-2`、`1024x1024`、`medium` 质量、PNG 输出。每张图应为单一主体、居中构图、干净纯色背景、无文字、无水印，适合 18-24 个月宝宝快速识别。
 
 ## 核心风格后缀 (必须包含)
 请在每个词汇的描述后直接粘贴以下内容：
-`, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+`, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.`
 
 ---
 
@@ -19,6 +21,17 @@
 - **警车**: `A black and white police patrol car with flashing lights, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
 - **自行车**: `A simple blue bicycle with two wheels and a bell, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
 - **轮船**: `A large white cruise ship floating on blue water, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **地铁**: `A sleek silver subway train passing by, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **拖拉机**: `A cheerful green farm tractor with large wheels, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **直升机**: `A small red helicopter with spinning top blades, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **摩托车**: `A cool blue motorcycle with two wheels, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **卡车**: `A big blue delivery truck with a large cargo box, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **帆船**: `A small sailboat with a white triangle sail on the water, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **高铁**: `A fast modern high-speed bullet train, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **热气球**: `A colorful striped hot air balloon flying in the sky, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **潜水艇**: `A cute yellow submarine underwater, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **吊车**: `A strong yellow construction crane with a hook, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **房车**: `A white camper van for camping trips, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
 
 ## 2. 动物世界 (Animals)
 - **小狗**: `A happy golden retriever puppy sitting and wagging its tail, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
@@ -33,6 +46,17 @@
 - **熊猫**: `A cute black and white giant panda eating bamboo, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
 - **斑马**: `A beautiful black and white striped zebra standing, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
 - **企鹅**: `A cute little penguin standing on ice, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **小猪**: `A cute pink baby pig with a curly tail, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **小牛**: `A lovely black and white dairy cow, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **小马**: `A beautiful brown pony with a fluffy mane, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **蝴蝶**: `A beautiful colorful butterfly with patterned wings, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **乌龟**: `A slow green turtle with a round shell, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **小鸟**: `A cute little blue bird singing on a branch, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **小羊**: `A fluffy white sheep with a happy face, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **青蛙**: `A happy green frog sitting on a lily pad, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **松鼠**: `A cute brown squirrel holding an acorn, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **蜗牛**: `A small snail with a spiral shell, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **狐狸**: `A clever orange fox with a bushy tail, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
 
 ## 3. 人物称呼 (Family)
 - **爸爸**: `A friendly young father character with a warm smile, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
@@ -45,6 +69,17 @@
 - **姐姐**: `A cheerful young girl character with pigtails, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
 - **弟弟**: `A cute baby boy character crawling, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
 - **妹妹**: `A cute baby girl character with a bow, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **宝宝**: `A super cute happy baby character with big eyes, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **外公**: `A kind grandpa character wearing a sweater, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **外婆**: `A gentle grandma character wearing a scarf, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **老师**: `A friendly female teacher holding a book, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **医生**: `A caring doctor wearing a white coat and a stethoscope, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **警察**: `A brave police officer character in a blue uniform, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **姑姑**: `A gentle auntie character smiling warmly, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **舅舅**: `A fun uncle character giving a thumbs up, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **厨师**: `A happy chef wearing a big white hat and holding a spatula, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **司机**: `A friendly bus driver with a uniform and a steering wheel, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **邮递员**: `A cheerful mail carrier with a bag of letters, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
 
 ## 4. 我的身体 (Body Parts)
 - **脑袋**: `A cute cartoon child's head, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
@@ -57,8 +92,19 @@
 - **耳朵**: `A pair of cute, round cartoon ears, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
 - **小手**: `A pair of small, chubby baby hands waving, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
 - **小脚**: `A pair of small, chubby baby feet, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **舌头**: `A cartoon pink playful tongue sticking out, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **肚子**: `A cute chubby cartoon baby belly, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **腿**: `A pair of chubby cartoon baby legs, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **胳膊**: `A pair of chubby cartoon baby arms, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **手指**: `Cute tiny cartoon baby fingers, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **脚趾**: `Cute tiny cartoon baby toes, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **膝盖**: `A pair of chubby cartoon baby knees, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **肩膀**: `Cute cartoon baby shoulders, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **脖子**: `A small cartoon baby neck, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **后背**: `A cute simple cartoon baby back, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
 
 ## 5. 认识数字 (Numbers)
+- **数字 0**: `A large 3D number 0, bright white, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
 - **数字 1**: `A large 3D number 1, bright blue, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
 - **数字 2**: `A large 3D number 2, bright red, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
 - **数字 3**: `A large 3D number 3, bright green, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
@@ -69,6 +115,16 @@
 - **数字 8**: `A large 3D number 8, bright cyan, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
 - **数字 9**: `A large 3D number 9, bright brown, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
 - **数字 10**: `A large 3D number 10, bright gold, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **数字 11**: `Large 3D numbers 11, bright lime green, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **数字 12**: `Large 3D numbers 12, bright mint, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **数字 13**: `Large 3D numbers 13, bright peach, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **数字 14**: `Large 3D numbers 14, bright violet, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **数字 15**: `Large 3D numbers 15, bright magenta, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **数字 16**: `Large 3D numbers 16, bright coral, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **数字 17**: `Large 3D numbers 17, bright teal, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **数字 18**: `Large 3D numbers 18, bright lavender, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **数字 19**: `Large 3D numbers 19, bright ruby, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **数字 20**: `Large 3D numbers 20, bright silver, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
 
 ## 6. 美味食物 (Food)
 - **苹果**: `A shiny red apple, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
@@ -81,6 +137,17 @@
 - **玉米**: `An ear of yellow corn, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
 - **葡萄**: `A bunch of purple grapes, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
 - **橙子**: `A bright orange fruit, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **蛋糕**: `A delicious round birthday cake with one candle, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **米饭**: `A small cute bowl filled with fluffy white rice, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **面条**: `A small bowl of wavy yellow noodles, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **饼干**: `A yummy chocolate chip cookie, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **胡萝卜**: `A bright orange carrot with green leaves, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **桃子**: `A soft pink and fuzzy peach, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **披萨**: `A slice of yummy pizza with melted cheese, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **汉堡**: `A tasty big hamburger with lettuce and tomato, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **奶酪**: `A yellow triangular block of cheese with holes, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **樱桃**: `A pair of bright red sweet cherries with green stems, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **西红柿**: `A fresh round red tomato, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
 
 ## 7. 自然生活 (Nature & Life)
 - **太阳**: `A bright yellow sun with a happy face, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
@@ -93,3 +160,16 @@
 - **床**: `A cozy small bed with a pillow, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
 - **椅子**: `A simple wooden chair, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
 - **杯子**: `A colorful drinking cup, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **星星**: `A glowing yellow five-pointed star, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **房子**: `A cute tiny house with a red roof and a chimney, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **衣服**: `A cute tiny colorful t-shirt, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **裤子**: `A pair of small blue pants, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **鞋子**: `A pair of cute tiny baby sneakers, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **帽子**: `A cute round yellow bucket hat, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **牙刷**: `A small cute colorful toothbrush with soft bristles, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **浴缸**: `A small white bathtub full of bubbles, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **门**: `A simple brown wooden door, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **窗户**: `A cute square glass window with blue curtains, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **电视**: `A simple flat screen television, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **沙发**: `A comfy soft yellow sofa chair, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
+- **书本**: `A thick open book with colorful pages, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.`
