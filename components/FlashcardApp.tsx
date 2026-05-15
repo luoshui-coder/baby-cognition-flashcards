@@ -328,7 +328,7 @@ export default function FlashcardApp() {
           <div>
             <p className="text-sm font-black text-[#ff7a6b]">家长区</p>
             <h2 id="admin-title" className="mt-1 flex items-center gap-2 text-2xl font-black text-[#233348] sm:text-3xl">
-              <Settings className="h-7 w-7" aria-hidden="true" /> 图片管理
+              <Settings className="h-7 w-7" aria-hidden="true" /> 设置与图片管理
             </h2>
           </div>
           <button
@@ -342,6 +342,28 @@ export default function FlashcardApp() {
 
         <div className="flex-1 overflow-y-auto p-4 sm:p-6">
           <div className="space-y-7">
+            <section aria-labelledby="admin-random-mode" className="rounded-3xl border-2 border-[#f1e6d6] bg-white p-4 shadow-[0_6px_0_#f1e6d6] sm:p-5">
+              <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+                <div className="min-w-0">
+                  <h3 id="admin-random-mode" className="flex items-center gap-2 text-xl font-black text-[#233348]">
+                    <Shuffle className="h-6 w-6 text-[#ff7a6b]" aria-hidden="true" />
+                    随机模式
+                  </h3>
+                  <p className="mt-2 text-sm font-bold leading-6 text-[#4d5f78]">
+                    开启后，每个分类里的卡片都会打乱顺序；关闭后恢复原始顺序。
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  onClick={toggleRandomMode}
+                  aria-pressed={isRandomMode}
+                  className={`inline-flex min-h-12 shrink-0 items-center justify-center rounded-full px-6 text-base font-black shadow-[0_5px_0_rgba(35,51,72,0.1)] transition-transform hover:-translate-y-0.5 active:translate-y-1 active:shadow-none ${isRandomMode ? 'bg-[#ff7a6b] text-white' : 'bg-[#fff3d8] text-[#8b6421]'}`}
+                >
+                  {isRandomMode ? '已开启' : '开启随机'}
+                </button>
+              </div>
+            </section>
+
             {categories.map((cat) => (
               <section key={cat.id} aria-labelledby={`admin-${cat.id}`} className="space-y-3">
                 <h3 id={`admin-${cat.id}`} className="inline-flex rounded-full bg-[#e9f7ff] px-4 py-2 text-lg font-black text-[#276683]">
