@@ -533,6 +533,256 @@
       "status": "generated",
       "generatedAt": "2026-05-10T23:45:42.714Z",
       "source": "codex-imagegen"
+    },
+    {
+      "category": "vehicles",
+      "categoryName": "交通工具",
+      "word": "出租车",
+      "file": "public/images/01_22_出租车.png",
+      "prompt": "A bright yellow taxi car with a small roof sign, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-15T15:13:17.469Z"
+    },
+    {
+      "category": "vehicles",
+      "categoryName": "交通工具",
+      "word": "校车",
+      "file": "public/images/01_23_校车.png",
+      "prompt": "A cheerful yellow school bus with rounded windows, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-15T15:13:17.469Z"
+    },
+    {
+      "category": "vehicles",
+      "categoryName": "交通工具",
+      "word": "垃圾车",
+      "file": "public/images/01_24_垃圾车.png",
+      "prompt": "A friendly green garbage truck with a rounded body, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-15T15:13:17.469Z"
+    },
+    {
+      "category": "vehicles",
+      "categoryName": "交通工具",
+      "word": "滑板车",
+      "file": "public/images/01_25_滑板车.png",
+      "prompt": "A cute small kick scooter with two wheels and a colorful handlebar, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-15T15:13:17.469Z"
+    },
+    {
+      "category": "animals",
+      "categoryName": "动物世界",
+      "word": "海豚",
+      "file": "public/images/02_24_海豚.png",
+      "prompt": "A smiling blue dolphin jumping gently, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-15T15:13:17.469Z"
+    },
+    {
+      "category": "animals",
+      "categoryName": "动物世界",
+      "word": "小鱼",
+      "file": "public/images/02_25_小鱼.png",
+      "prompt": "A small cute orange fish with round eyes and tiny fins, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-15T15:13:17.469Z"
+    },
+    {
+      "category": "family",
+      "categoryName": "人物称呼",
+      "word": "护士",
+      "file": "public/images/03_22_护士.png",
+      "prompt": "A kind nurse character in a soft blue uniform holding a small heart, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-15T15:13:17.469Z"
+    },
+    {
+      "category": "family",
+      "categoryName": "人物称呼",
+      "word": "消防员",
+      "file": "public/images/03_23_消防员.png",
+      "prompt": "A friendly firefighter character wearing a red helmet and safety suit, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-15T15:13:17.469Z"
+    },
+    {
+      "category": "family",
+      "categoryName": "人物称呼",
+      "word": "朋友",
+      "file": "public/images/03_24_朋友.png",
+      "prompt": "Two friendly toddler friends smiling and waving together, centered subjects, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-15T15:13:17.469Z"
+    },
+    {
+      "category": "family",
+      "categoryName": "人物称呼",
+      "word": "小朋友",
+      "file": "public/images/03_25_小朋友.png",
+      "prompt": "A cheerful toddler child character standing and smiling, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-15T15:13:17.469Z"
+    },
+    {
+      "category": "body",
+      "categoryName": "我的身体",
+      "word": "脸蛋",
+      "file": "public/images/04_21_脸蛋.png",
+      "prompt": "A cute round baby face with rosy cheeks, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-15T15:13:17.469Z"
+    },
+    {
+      "category": "body",
+      "categoryName": "我的身体",
+      "word": "下巴",
+      "file": "public/images/04_22_下巴.png",
+      "prompt": "A simple cute baby lower face highlighting a small rounded chin, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-15T15:13:17.469Z"
+    },
+    {
+      "category": "body",
+      "categoryName": "我的身体",
+      "word": "额头",
+      "file": "public/images/04_23_额头.png",
+      "prompt": "A cute simple baby face highlighting the forehead area, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-15T15:13:17.469Z"
+    },
+    {
+      "category": "body",
+      "categoryName": "我的身体",
+      "word": "手掌",
+      "file": "public/images/04_24_手掌.png",
+      "prompt": "A cute open baby palm with five tiny fingers, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-15T15:13:17.469Z"
+    },
+    {
+      "category": "body",
+      "categoryName": "我的身体",
+      "word": "脚跟",
+      "file": "public/images/04_25_脚跟.png",
+      "prompt": "A cute small baby heel and foot, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-15T15:13:17.469Z"
+    },
+    {
+      "category": "numbers",
+      "categoryName": "认识数字",
+      "word": "数字 21",
+      "file": "public/images/05_21_数字21.png",
+      "prompt": "Large 3D numbers 21, bright sky blue, single centered subject, no text except the number itself, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-15T15:13:17.469Z"
+    },
+    {
+      "category": "numbers",
+      "categoryName": "认识数字",
+      "word": "数字 22",
+      "file": "public/images/05_22_数字22.png",
+      "prompt": "Large 3D numbers 22, bright apple green, single centered subject, no text except the number itself, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-15T15:13:17.469Z"
+    },
+    {
+      "category": "numbers",
+      "categoryName": "认识数字",
+      "word": "数字 23",
+      "file": "public/images/05_23_数字23.png",
+      "prompt": "Large 3D numbers 23, bright orange, single centered subject, no text except the number itself, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-15T15:13:17.469Z"
+    },
+    {
+      "category": "numbers",
+      "categoryName": "认识数字",
+      "word": "数字 24",
+      "file": "public/images/05_24_数字24.png",
+      "prompt": "Large 3D numbers 24, bright pink purple, single centered subject, no text except the number itself, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-15T15:13:17.469Z"
+    },
+    {
+      "category": "food",
+      "categoryName": "美味食物",
+      "word": "黄瓜",
+      "file": "public/images/06_22_黄瓜.png",
+      "prompt": "A fresh green cucumber with tiny bumps and a soft rounded shape, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-15T15:13:17.469Z"
+    },
+    {
+      "category": "food",
+      "categoryName": "美味食物",
+      "word": "土豆",
+      "file": "public/images/06_23_土豆.png",
+      "prompt": "A cute round brown potato with a few small dimples, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-15T15:13:17.469Z"
+    },
+    {
+      "category": "food",
+      "categoryName": "美味食物",
+      "word": "南瓜",
+      "file": "public/images/06_24_南瓜.png",
+      "prompt": "A cute bright orange pumpkin with a green stem, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-15T15:13:17.469Z"
+    },
+    {
+      "category": "food",
+      "categoryName": "美味食物",
+      "word": "冰淇淋",
+      "file": "public/images/06_25_冰淇淋.png",
+      "prompt": "A cute vanilla and strawberry ice cream cone with rounded scoops, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-15T15:13:17.469Z"
+    },
+    {
+      "category": "nature",
+      "categoryName": "自然生活",
+      "word": "彩虹",
+      "file": "public/images/07_24_彩虹.png",
+      "prompt": "A bright soft rainbow with tiny fluffy clouds at both ends, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-15T15:13:17.469Z"
+    },
+    {
+      "category": "nature",
+      "categoryName": "自然生活",
+      "word": "台灯",
+      "file": "public/images/07_25_台灯.png",
+      "prompt": "A small cute bedside table lamp with a warm yellow shade, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for 18-24 month toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-15T15:13:17.469Z"
     }
   ]
 }

@@ -25,6 +25,10 @@ export const categories = [
       { word: '潜水艇', image: '/images/01_19_潜水艇.png' },
       { word: '吊车', image: '/images/01_20_吊车.png' },
       { word: '房车', image: '/images/01_21_房车.png' },
+      { word: '出租车', image: '/images/01_22_出租车.png' },
+      { word: '校车', image: '/images/01_23_校车.png' },
+      { word: '垃圾车', image: '/images/01_24_垃圾车.png' },
+      { word: '滑板车', image: '/images/01_25_滑板车.png' },
     ],
   },
   {
@@ -55,6 +59,8 @@ export const categories = [
       { word: '松鼠', image: '/images/02_21_松鼠.png' },
       { word: '蜗牛', image: '/images/02_22_蜗牛.png' },
       { word: '狐狸', image: '/images/02_23_狐狸.png' },
+      { word: '海豚', image: '/images/02_24_海豚.png' },
+      { word: '小鱼', image: '/images/02_25_小鱼.png' },
     ],
   },
   {
@@ -83,6 +89,10 @@ export const categories = [
       { word: '厨师', image: '/images/03_19_厨师.png' },
       { word: '司机', image: '/images/03_20_司机.png' },
       { word: '邮递员', image: '/images/03_21_邮递员.png' },
+      { word: '护士', image: '/images/03_22_护士.png' },
+      { word: '消防员', image: '/images/03_23_消防员.png' },
+      { word: '朋友', image: '/images/03_24_朋友.png' },
+      { word: '小朋友', image: '/images/03_25_小朋友.png' },
     ],
   },
   {
@@ -110,6 +120,11 @@ export const categories = [
       { word: '肩膀', image: '/images/04_18_肩膀.png' },
       { word: '脖子', image: '/images/04_19_脖子.png' },
       { word: '后背', image: '/images/04_20_后背.png' },
+      { word: '脸蛋', image: '/images/04_21_脸蛋.png' },
+      { word: '下巴', image: '/images/04_22_下巴.png' },
+      { word: '额头', image: '/images/04_23_额头.png' },
+      { word: '手掌', image: '/images/04_24_手掌.png' },
+      { word: '脚跟', image: '/images/04_25_脚跟.png' },
     ],
   },
   {
@@ -138,6 +153,10 @@ export const categories = [
       { word: '数字 18', image: '/images/05_18_数字18.png' },
       { word: '数字 19', image: '/images/05_19_数字19.png' },
       { word: '数字 20', image: '/images/05_20_数字20.png' },
+      { word: '数字 21', image: '/images/05_21_数字21.png' },
+      { word: '数字 22', image: '/images/05_22_数字22.png' },
+      { word: '数字 23', image: '/images/05_23_数字23.png' },
+      { word: '数字 24', image: '/images/05_24_数字24.png' },
     ],
   },
   {
@@ -166,6 +185,10 @@ export const categories = [
       { word: '奶酪', image: '/images/06_19_奶酪.png' },
       { word: '樱桃', image: '/images/06_20_樱桃.png' },
       { word: '西红柿', image: '/images/06_21_西红柿.png' },
+      { word: '黄瓜', image: '/images/06_22_黄瓜.png' },
+      { word: '土豆', image: '/images/06_23_土豆.png' },
+      { word: '南瓜', image: '/images/06_24_南瓜.png' },
+      { word: '冰淇淋', image: '/images/06_25_冰淇淋.png' },
     ],
   },
   {
@@ -196,6 +219,8 @@ export const categories = [
       { word: '电视', image: '/images/07_21_电视.png' },
       { word: '沙发', image: '/images/07_22_沙发.png' },
       { word: '书本', image: '/images/07_23_书本.png' },
+      { word: '彩虹', image: '/images/07_24_彩虹.png' },
+      { word: '台灯', image: '/images/07_25_台灯.png' },
     ],
   },
 ] as const;

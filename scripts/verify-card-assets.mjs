@@ -66,8 +66,8 @@ async function main() {
     }
   }
 
-  if (total !== 150) {
-    errors.push(`Expected 150 cards, found ${total}.`);
+  if (total !== 175) {
+    errors.push(`Expected 175 cards, found ${total}.`);
   }
 
   console.log(`Categories: ${categories.length}`);

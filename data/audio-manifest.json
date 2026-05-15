@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-10T12:28:58.829Z",
+  "generatedAt": "2026-05-15T15:24:59.086Z",
   "config": {
     "model": "mimo-v2.5-tts",
     "voice": "冰糖",
@@ -95,6 +95,22 @@
       "fingerprint": "fe828950472923d5",
       "path": "/audio/fe828950472923d5.wav"
     },
+    "出租车": {
+      "fingerprint": "2a513d5e630f7a60",
+      "path": "/audio/2a513d5e630f7a60.wav"
+    },
+    "校车": {
+      "fingerprint": "e3373f98c65cc3af",
+      "path": "/audio/e3373f98c65cc3af.wav"
+    },
+    "垃圾车": {
+      "fingerprint": "918e969fb03669f1",
+      "path": "/audio/918e969fb03669f1.wav"
+    },
+    "滑板车": {
+      "fingerprint": "ba1579b19c5def08",
+      "path": "/audio/ba1579b19c5def08.wav"
+    },
     "小狗": {
       "fingerprint": "2eb5e0a7c91c6f67",
       "path": "/audio/2eb5e0a7c91c6f67.wav"
@@ -187,6 +203,14 @@
       "fingerprint": "fdbfee5ec071c4c6",
       "path": "/audio/fdbfee5ec071c4c6.wav"
     },
+    "海豚": {
+      "fingerprint": "de557d89e6ebc4d4",
+      "path": "/audio/de557d89e6ebc4d4.wav"
+    },
+    "小鱼": {
+      "fingerprint": "2b8e5e5b13f86679",
+      "path": "/audio/2b8e5e5b13f86679.wav"
+    },
     "爸爸": {
       "fingerprint": "01c8a92f32962d67",
       "path": "/audio/01c8a92f32962d67.wav"
@@ -271,6 +295,22 @@
       "fingerprint": "c98f7bcfde83dc02",
       "path": "/audio/c98f7bcfde83dc02.wav"
     },
+    "护士": {
+      "fingerprint": "20990730ec7ddb8c",
+      "path": "/audio/20990730ec7ddb8c.wav"
+    },
+    "消防员": {
+      "fingerprint": "4889c63456af6de4",
+      "path": "/audio/4889c63456af6de4.wav"
+    },
+    "朋友": {
+      "fingerprint": "932f40b2850d6c57",
+      "path": "/audio/932f40b2850d6c57.wav"
+    },
+    "小朋友": {
+      "fingerprint": "b74651ec124751a8",
+      "path": "/audio/b74651ec124751a8.wav"
+    },
     "脑袋": {
       "fingerprint": "6b3e2a75e5b186bb",
       "path": "/audio/6b3e2a75e5b186bb.wav"
@@ -350,6 +390,26 @@
     "后背": {
       "fingerprint": "630a2c43704f5a5a",
       "path": "/audio/630a2c43704f5a5a.wav"
+    },
+    "脸蛋": {
+      "fingerprint": "7eedfc2a9f4474d9",
+      "path": "/audio/7eedfc2a9f4474d9.wav"
+    },
+    "下巴": {
+      "fingerprint": "82b9733ba3ccf3a1",
+      "path": "/audio/82b9733ba3ccf3a1.wav"
+    },
+    "额头": {
+      "fingerprint": "6ec69bf1a60a78c8",
+      "path": "/audio/6ec69bf1a60a78c8.wav"
+    },
+    "手掌": {
+      "fingerprint": "0bfd9cebb0a9fd23",
+      "path": "/audio/0bfd9cebb0a9fd23.wav"
+    },
+    "脚跟": {
+      "fingerprint": "d04790ce2eac73ff",
+      "path": "/audio/d04790ce2eac73ff.wav"
     },
     "数字 0": {
       "fingerprint": "d9bf86c9469a0015",
@@ -435,6 +495,22 @@
       "fingerprint": "1646ee52677b3bc0",
       "path": "/audio/1646ee52677b3bc0.wav"
     },
+    "数字 21": {
+      "fingerprint": "9b68ebaba84d8294",
+      "path": "/audio/9b68ebaba84d8294.wav"
+    },
+    "数字 22": {
+      "fingerprint": "ae3b828afddc0feb",
+      "path": "/audio/ae3b828afddc0feb.wav"
+    },
+    "数字 23": {
+      "fingerprint": "6434baf395d4d21e",
+      "path": "/audio/6434baf395d4d21e.wav"
+    },
+    "数字 24": {
+      "fingerprint": "72d11d8cff4d6820",
+      "path": "/audio/72d11d8cff4d6820.wav"
+    },
     "苹果": {
       "fingerprint": "8ce44766bfe0f188",
       "path": "/audio/8ce44766bfe0f188.wav"
@@ -518,6 +594,22 @@
     "西红柿": {
       "fingerprint": "374c05db34a0f8a6",
       "path": "/audio/374c05db34a0f8a6.wav"
+    },
+    "黄瓜": {
+      "fingerprint": "271ef968e29618c3",
+      "path": "/audio/271ef968e29618c3.wav"
+    },
+    "土豆": {
+      "fingerprint": "6493c37133bc2127",
+      "path": "/audio/6493c37133bc2127.wav"
+    },
+    "南瓜": {
+      "fingerprint": "ba730bef06c2d1b0",
+      "path": "/audio/ba730bef06c2d1b0.wav"
+    },
+    "冰淇淋": {
+      "fingerprint": "47b636c6408962c8",
+      "path": "/audio/47b636c6408962c8.wav"
     },
     "太阳": {
       "fingerprint": "403848b4a2db0657",
@@ -610,6 +702,14 @@
     "书本": {
       "fingerprint": "d6432df400e5723f",
       "path": "/audio/d6432df400e5723f.wav"
+    },
+    "彩虹": {
+      "fingerprint": "6c5554fd2973658e",
+      "path": "/audio/6c5554fd2973658e.wav"
+    },
+    "台灯": {
+      "fingerprint": "a21d17c2a946c807",
+      "path": "/audio/a21d17c2a946c807.wav"
     }
   }
 }
