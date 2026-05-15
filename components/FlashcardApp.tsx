@@ -5,18 +5,39 @@ import { motion, AnimatePresence } from 'motion/react';
 import { categories } from '@/data/cards';
 import audioManifest from '@/data/audio-manifest.json';
 import MouseTrail from '@/components/MouseTrail';
-import { ChevronLeft, ChevronRight, CheckCircle2, Info, Play, Settings, Sparkles, Upload, X } from 'lucide-react';
+import { ChevronLeft, ChevronRight, CheckCircle2, Info, Play, Settings, Shuffle, Sparkles, Upload, X } from 'lucide-react';
 import Image from 'next/image';
 import { getOrGenerateImage } from '@/lib/image-generator';
 import { get as dbGet, set as dbSet } from 'idb-keyval';
 
 const WELCOME_TTS_TEXT = '欢迎来到宝宝认知世界！';
 
+function createOrderedIndices(length: number) {
+  return Array.from({ length }, (_, index) => index);
+}
+
+function createShuffledIndices(length: number) {
+  const indices = createOrderedIndices(length);
+
+  for (let index = indices.length - 1; index > 0; index -= 1) {
+    const swapIndex = Math.floor(Math.random() * (index + 1));
+    [indices[index], indices[swapIndex]] = [indices[swapIndex], indices[index]];
+  }
+
+  return indices;
+}
+
+function createShuffledCategoryOrders() {
+  return categories.map((category) => createShuffledIndices(category.items.length));
+}
+
 export default function FlashcardApp() {
   const [isStarted, setIsStarted] = useState(false);
   const [showAdmin, setShowAdmin] = useState(false);
   const [catIndex, setCatIndex] = useState(0);
   const [cardIndex, setCardIndex] = useState(0);
+  const [isRandomMode, setIsRandomMode] = useState(false);
+  const [randomOrders, setRandomOrders] = useState<number[][]>(() => createShuffledCategoryOrders());
   const [isAnimating, setIsAnimating] = useState(false);
   const [imageUrl, setImageUrl] = useState<string>('');
   const [isGenerating, setIsGenerating] = useState(false);
@@ -29,7 +50,8 @@ export default function FlashcardApp() {
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
   const currentCategory = categories[catIndex];
-  const currentCard = currentCategory.items[cardIndex];
+  const currentOrder = isRandomMode ? randomOrders[catIndex] : createOrderedIndices(currentCategory.items.length);
+  const currentCard = currentCategory.items[currentOrder[cardIndex] ?? 0];
   const progressPercent = ((cardIndex + 1) / currentCategory.items.length) * 100;
   const categoryTones = [
     'from-sky-100 via-white to-cyan-50',
@@ -209,6 +231,19 @@ export default function FlashcardApp() {
     setIsAnimating(false);
     setCatIndex((prev) => (prev - 1 + categories.length) % categories.length);
     setCardIndex(0);
+  }, []);
+
+  const toggleRandomMode = useCallback(() => {
+    setIsGenerating(true);
+    setIsAnimating(false);
+    setCardIndex(0);
+    setIsRandomMode((current) => {
+      if (!current) {
+        setRandomOrders(createShuffledCategoryOrders());
+      }
+
+      return !current;
+    });
   }, []);
 
   // --- Fullscreen & Lock ---
@@ -415,7 +450,7 @@ export default function FlashcardApp() {
               <Info className="mt-1 h-6 w-6 shrink-0" aria-hidden="true" />
               <div>
                 <h2 className="text-xl font-black">家长控制</h2>
-                <p className="mt-1 text-base font-bold leading-7">方向键切换卡片和主题，长按 Esc 3 秒退出全屏。任意点击或按键都会朗读当前词语。</p>
+                <p className="mt-1 text-base font-bold leading-7">方向键切换卡片和主题，随机模式可打乱每个分类顺序。任意点击或按键都会朗读当前词语，长按 Esc 3 秒退出全屏。</p>
               </div>
             </div>
             <div className="mt-4 grid grid-cols-2 gap-3">
@@ -460,13 +495,24 @@ export default function FlashcardApp() {
             <div className="h-full rounded-full bg-[#ff7a6b]" style={{ width: `${progressPercent}%` }} />
           </div>
         </div>
-        <button
-          onClick={(e) => { e.stopPropagation(); exitFullscreen(); }}
-          className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-white/82 text-[#233348] shadow-[0_5px_0_rgba(35,51,72,0.08)] backdrop-blur transition-transform hover:-translate-y-0.5 active:translate-y-1 active:shadow-none sm:h-14 sm:w-14"
-          aria-label="退出学习"
-        >
-          <X className="h-6 w-6" />
-        </button>
+        <div className="flex shrink-0 items-center gap-2">
+          <button
+            onClick={(e) => { e.stopPropagation(); toggleRandomMode(); }}
+            className={`grid h-12 w-12 place-items-center rounded-full shadow-[0_5px_0_rgba(35,51,72,0.08)] backdrop-blur transition-transform hover:-translate-y-0.5 active:translate-y-1 active:shadow-none sm:h-14 sm:w-14 ${isRandomMode ? 'bg-[#ff7a6b] text-white' : 'bg-white/82 text-[#233348]'}`}
+            aria-label={isRandomMode ? '关闭随机模式' : '开启随机模式'}
+            aria-pressed={isRandomMode}
+            title={isRandomMode ? '随机模式已开启' : '随机模式'}
+          >
+            <Shuffle className="h-6 w-6" />
+          </button>
+          <button
+            onClick={(e) => { e.stopPropagation(); exitFullscreen(); }}
+            className="grid h-12 w-12 place-items-center rounded-full bg-white/82 text-[#233348] shadow-[0_5px_0_rgba(35,51,72,0.08)] backdrop-blur transition-transform hover:-translate-y-0.5 active:translate-y-1 active:shadow-none sm:h-14 sm:w-14"
+            aria-label="退出学习"
+          >
+            <X className="h-6 w-6" />
+          </button>
+        </div>
       </header>
 
       <button
@@ -487,7 +533,7 @@ export default function FlashcardApp() {
       <div className="absolute inset-0 flex items-center justify-center px-4 pb-24 pt-28 sm:px-8 sm:pb-8 sm:pt-28">
         <AnimatePresence mode="wait">
           <motion.div
-            key={`${catIndex}-${cardIndex}`}
+            key={`${currentCategory.id}-${currentCard.word}-${cardIndex}`}
             initial={{ opacity: 0, scale: 0.88, y: 36 }}
             animate={{
               opacity: 1,
