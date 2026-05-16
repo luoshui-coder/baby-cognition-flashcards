@@ -783,6 +783,356 @@
       "status": "generated",
       "source": "codex-imagegen",
       "generatedAt": "2026-05-15T15:13:17.469Z"
+    },
+    {
+      "category": "vehicles",
+      "categoryName": "交通工具",
+      "word": "电动车",
+      "file": "public/images/01_26_电动车.png",
+      "prompt": "A common Chinese family electric scooter with a simple seat and handlebar, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "vehicles",
+      "categoryName": "交通工具",
+      "word": "三轮车",
+      "file": "public/images/01_27_三轮车.png",
+      "prompt": "A small practical three-wheeled cargo tricycle often seen near Chinese neighborhoods, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "vehicles",
+      "categoryName": "交通工具",
+      "word": "婴儿车",
+      "file": "public/images/01_28_婴儿车.png",
+      "prompt": "A cute baby stroller used by families for walks, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "vehicles",
+      "categoryName": "交通工具",
+      "word": "快递车",
+      "file": "public/images/01_29_快递车.png",
+      "prompt": "A small delivery cart loaded with neat parcels, common in Chinese residential communities, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "vehicles",
+      "categoryName": "交通工具",
+      "word": "玩具车",
+      "file": "public/images/01_30_玩具车.png",
+      "prompt": "A colorful toy car for a toddler boy, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "animals",
+      "categoryName": "动物世界",
+      "word": "金鱼",
+      "file": "public/images/02_26_金鱼.png",
+      "prompt": "A small orange goldfish like a home aquarium pet, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "animals",
+      "categoryName": "动物世界",
+      "word": "小鸡",
+      "file": "public/images/02_27_小鸡.png",
+      "prompt": "A fluffy yellow chick, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "animals",
+      "categoryName": "动物世界",
+      "word": "小鹅",
+      "file": "public/images/02_28_小鹅.png",
+      "prompt": "A cute little white gosling, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "animals",
+      "categoryName": "动物世界",
+      "word": "蚂蚁",
+      "file": "public/images/02_29_蚂蚁.png",
+      "prompt": "A friendly simple black ant with rounded body parts, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "animals",
+      "categoryName": "动物世界",
+      "word": "小虫",
+      "file": "public/images/02_30_小虫.png",
+      "prompt": "A tiny friendly green caterpillar-like bug, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "family",
+      "categoryName": "人物称呼",
+      "word": "伯伯",
+      "file": "public/images/03_26_伯伯.png",
+      "prompt": "A kind middle-aged uncle character, familiar Chinese family relative, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "family",
+      "categoryName": "人物称呼",
+      "word": "婶婶",
+      "file": "public/images/03_27_婶婶.png",
+      "prompt": "A warm auntie character smiling gently, familiar Chinese family relative, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "family",
+      "categoryName": "人物称呼",
+      "word": "保安",
+      "file": "public/images/03_28_保安.png",
+      "prompt": "A friendly residential community security guard in a neat uniform, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "family",
+      "categoryName": "人物称呼",
+      "word": "快递员",
+      "file": "public/images/03_29_快递员.png",
+      "prompt": "A cheerful Chinese delivery worker holding a small parcel, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "family",
+      "categoryName": "人物称呼",
+      "word": "邻居",
+      "file": "public/images/03_30_邻居.png",
+      "prompt": "A friendly neighbor adult waving hello, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "body",
+      "categoryName": "我的身体",
+      "word": "屁股",
+      "file": "public/images/04_26_屁股.png",
+      "prompt": "A simple cute toddler lower body from behind wearing shorts, clearly showing the bottom in a non-medical child-safe way, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "body",
+      "categoryName": "我的身体",
+      "word": "肚脐",
+      "file": "public/images/04_27_肚脐.png",
+      "prompt": "A cute baby belly with a small round belly button, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "body",
+      "categoryName": "我的身体",
+      "word": "指甲",
+      "file": "public/images/04_28_指甲.png",
+      "prompt": "A cute toddler hand close-up with clean tiny fingernails, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "body",
+      "categoryName": "我的身体",
+      "word": "手腕",
+      "file": "public/images/04_29_手腕.png",
+      "prompt": "A cute small toddler wrist and hand, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "body",
+      "categoryName": "我的身体",
+      "word": "脚腕",
+      "file": "public/images/04_30_脚腕.png",
+      "prompt": "A cute small toddler ankle and foot, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "numbers",
+      "categoryName": "认识数字",
+      "word": "数字 25",
+      "file": "public/images/05_25_数字25.png",
+      "prompt": "Large 3D numbers 25, bright sky blue and orange, single centered subject, no text except the number itself, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "numbers",
+      "categoryName": "认识数字",
+      "word": "数字 26",
+      "file": "public/images/05_26_数字26.png",
+      "prompt": "Large 3D numbers 26, bright green and yellow, single centered subject, no text except the number itself, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "numbers",
+      "categoryName": "认识数字",
+      "word": "数字 27",
+      "file": "public/images/05_27_数字27.png",
+      "prompt": "Large 3D numbers 27, bright red and blue, single centered subject, no text except the number itself, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "numbers",
+      "categoryName": "认识数字",
+      "word": "数字 28",
+      "file": "public/images/05_28_数字28.png",
+      "prompt": "Large 3D numbers 28, bright purple and mint, single centered subject, no text except the number itself, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "numbers",
+      "categoryName": "认识数字",
+      "word": "数字 29",
+      "file": "public/images/05_29_数字29.png",
+      "prompt": "Large 3D numbers 29, bright pink and lime, single centered subject, no text except the number itself, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for toddler cognition.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "food",
+      "categoryName": "美味食物",
+      "word": "包子",
+      "file": "public/images/06_26_包子.png",
+      "prompt": "A soft white steamed baozi bun, familiar Chinese breakfast food, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "food",
+      "categoryName": "美味食物",
+      "word": "馒头",
+      "file": "public/images/06_27_馒头.png",
+      "prompt": "A soft white steamed mantou bun, familiar Chinese staple food, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "food",
+      "categoryName": "美味食物",
+      "word": "饺子",
+      "file": "public/images/06_28_饺子.png",
+      "prompt": "A small plate of plump Chinese dumplings, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "food",
+      "categoryName": "美味食物",
+      "word": "粥",
+      "file": "public/images/06_29_粥.png",
+      "prompt": "A warm small bowl of white rice porridge with a spoon, familiar baby-friendly Chinese food, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "food",
+      "categoryName": "美味食物",
+      "word": "豆腐",
+      "file": "public/images/06_30_豆腐.png",
+      "prompt": "Soft white tofu cubes on a small plate, familiar Chinese home food, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "nature",
+      "categoryName": "自然生活",
+      "word": "饭碗",
+      "file": "public/images/07_26_饭碗.png",
+      "prompt": "A small cute rice bowl used at home, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "nature",
+      "categoryName": "自然生活",
+      "word": "勺子",
+      "file": "public/images/07_27_勺子.png",
+      "prompt": "A small toddler spoon used for eating at home, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "nature",
+      "categoryName": "自然生活",
+      "word": "筷子",
+      "file": "public/images/07_28_筷子.png",
+      "prompt": "A pair of simple child-safe chopsticks used at a Chinese family table, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "nature",
+      "categoryName": "自然生活",
+      "word": "毛巾",
+      "file": "public/images/07_29_毛巾.png",
+      "prompt": "A soft folded towel used for washing face at home, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
+    },
+    {
+      "category": "nature",
+      "categoryName": "自然生活",
+      "word": "纸巾",
+      "file": "public/images/07_30_纸巾.png",
+      "prompt": "A small pack of tissues with one tissue pulled out, familiar household item, single centered subject, no text, no watermark, 3D clay render style, round and cute, high saturation pastel colors, clean solid background, soft studio lighting, tilt-shift, C4D, Octane Render, minimalist, suitable for an 18-month-old Chinese toddler boy learning familiar everyday objects at home and around the neighborhood.",
+      "status": "generated",
+      "source": "codex-imagegen",
+      "generatedAt": "2026-05-16T02:46:24.900Z"
     }
   ]
 }
