@@ -10,6 +10,9 @@
     "generate:audio": "node scripts/generate-card-audio.mjs",
     "generate:images": "node scripts/generate-card-images.mjs",
     "verify:cards": "node scripts/verify-card-assets.mjs",
+    "verify:audio": "node scripts/verify-card-audio.mjs",
+    "verify:assets": "npm run verify:cards && npm run verify:audio && npm run verify:images",
+    "verify:images": "node scripts/verify-card-assets.mjs --strict-images --require-generated-images",
     "clean": "next clean"
   },
   "dependencies": {

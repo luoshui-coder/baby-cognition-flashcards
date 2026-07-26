@@ -1,12 +1,12 @@
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, stat, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import ts from 'typescript';
 
 const rootDir = process.cwd();
 const cardsPath = path.join(rootDir, 'data', 'cards.ts');
 const manifestPath = path.join(rootDir, 'data', 'audio-manifest.json');
 const audioDir = path.join(rootDir, 'public', 'audio');
+const envLocalPath = path.join(rootDir, '.env.local');
 const welcomeText = '欢迎来到宝宝认知世界！';
 const requestTimeoutMs = 30000;
 const maxRetries = 3;
@@ -24,18 +24,16 @@ const audioConfig = {
 };
 
 async function main() {
-  const apiKey = process.env.MIMO_API_KEY;
+  const apiKey = await loadMimoApiKey();
   if (!apiKey) {
     throw new Error('MIMO_API_KEY 未配置，无法生成音频。');
   }
 
-  const texts = [welcomeText, ...await loadCardWords()];
+  const texts = await loadSpokenTexts();
   const uniqueTexts = Array.from(new Set(texts));
 
   await mkdir(audioDir, { recursive: true });
 
-  const previousManifest = await loadManifest();
-  const previousEntries = new Map(Object.entries(previousManifest.entries ?? {}));
   const nextEntries = {};
 
   let generated = 0;
@@ -74,29 +72,33 @@ async function main() {
   console.log(`audio manifest updated: generated=${generated}, reused=${reused}, total=${uniqueTexts.length}`);
 }
 
-async function loadCardWords() {
+async function loadSpokenTexts() {
   const source = await readFile(cardsPath, 'utf8');
-  const sourceFile = ts.createSourceFile(cardsPath, source, ts.ScriptTarget.Latest, true, ts.ScriptKind.TS);
-  const words = [];
+  const texts = [welcomeText, '找一找', '找到了', '再看看'];
 
-  function visit(node) {
-    if (ts.isPropertyAssignment(node) && ts.isIdentifier(node.name) && node.name.text === 'word') {
-      if (ts.isStringLiteral(node.initializer)) {
-        words.push(node.initializer.text);
-      }
-    }
-    ts.forEachChild(node, visit);
+  for (const match of source.matchAll(/\{ word: '([^']+)', image: '[^']+' \}/g)) {
+    texts.push(match[1]);
   }
 
-  visit(sourceFile);
-  return words;
+  return texts;
 }
 
-async function loadManifest() {
+async function loadMimoApiKey() {
+  if (process.env.MIMO_API_KEY) {
+    return process.env.MIMO_API_KEY;
+  }
+
   try {
-    return JSON.parse(await readFile(manifestPath, 'utf8'));
+    const envLocal = await readFile(envLocalPath, 'utf8');
+    const match = envLocal.match(/^MIMO_API_KEY=(.*)$/m);
+
+    if (!match) {
+      return '';
+    }
+
+    return match[1].trim().replace(/^['"]|['"]$/g, '');
   } catch {
-    return { entries: {} };
+    return '';
   }
 }
 

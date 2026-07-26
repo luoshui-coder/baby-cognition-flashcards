@@ -1,6 +1,8 @@
 node_modules/
 .next/
 coverage/
+.playwright-cli/
+output/playwright/
 .DS_Store
 *.log
 *.fileloc

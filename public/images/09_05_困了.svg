@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" rx="180" fill="#F2EFFF"/>
+  <circle cx="512" cy="512" r="250" fill="#C6B8FF"/>
+  <path d="M392 470c24-22 52-22 76 0" fill="none" stroke="#2A3040" stroke-linecap="round" stroke-width="24"/>
+  <path d="M556 470c24-22 52-22 76 0" fill="none" stroke="#2A3040" stroke-linecap="round" stroke-width="24"/>
+  <path d="M448 632c34 25 94 25 128 0" fill="none" stroke="#2A3040" stroke-linecap="round" stroke-width="28"/>
+  <text x="746" y="310" text-anchor="middle" font-size="110" fill="#6E61C9">Z</text>
+</svg>

@@ -9,6 +9,10 @@ const rootDir = process.cwd();
 const manifestPath = path.join(rootDir, 'generated-images-manifest.json');
 const maxAttempts = 3;
 const retryDelayMs = 3000;
+const requiredModel = 'gpt-image-2';
+const requiredSize = '1024x1024';
+const requiredOutputFormat = 'png';
+const generatedSource = `openai:${requiredModel}`;
 
 async function loadLocalEnv() {
   for (const filename of ['.env.local', '.env']) {
@@ -36,6 +40,7 @@ function parseArgs(argv) {
     limit: null,
     force: false,
     dryRun: false,
+    onlyNonGptImage2: false,
   };
 
   for (let i = 0; i < argv.length; i += 1) {
@@ -50,6 +55,8 @@ function parseArgs(argv) {
       args.force = true;
     } else if (arg === '--dry-run') {
       args.dryRun = true;
+    } else if (arg === '--only-non-gpt-image-2') {
+      args.onlyNonGptImage2 = true;
     } else {
       throw new Error(`Unknown argument: ${arg}`);
     }
@@ -77,10 +84,15 @@ function selectItems(manifest, args) {
     items = items.filter((item) => item.category === args.category);
   }
 
+  if (args.onlyNonGptImage2) {
+    items = items.filter((item) => item.model !== requiredModel || item.source !== generatedSource);
+  }
+
   items = items.filter((item) => {
     const targetPath = path.join(rootDir, item.file);
     if (args.force) return true;
-    return !existsSync(targetPath) && item.status !== 'generated';
+    if (args.onlyNonGptImage2) return true;
+    return !existsSync(targetPath) || item.status !== 'generated';
   });
 
   if (args.limit !== null) {
@@ -88,6 +100,44 @@ function selectItems(manifest, args) {
   }
 
   return items;
+}
+
+function assertManifestConfig(manifest) {
+  const errors = [];
+  if (manifest.model !== requiredModel) {
+    errors.push(`manifest.model must be ${requiredModel}, found ${manifest.model}`);
+  }
+  if (manifest.size !== requiredSize) {
+    errors.push(`manifest.size must be ${requiredSize}, found ${manifest.size}`);
+  }
+  if (manifest.output_format !== requiredOutputFormat) {
+    errors.push(`manifest.output_format must be ${requiredOutputFormat}, found ${manifest.output_format}`);
+  }
+
+  if (errors.length > 0) {
+    throw new Error(errors.join('\n'));
+  }
+}
+
+function readPngDimensions(buffer) {
+  const pngSignature = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
+  if (buffer.length < 24 || !buffer.subarray(0, 8).equals(pngSignature)) {
+    throw new Error('Generated image is not a PNG file.');
+  }
+
+  return {
+    width: buffer.readUInt32BE(16),
+    height: buffer.readUInt32BE(20),
+  };
+}
+
+function assertGeneratedImage(buffer, item) {
+  const { width, height } = readPngDimensions(buffer);
+  if (width !== 1024 || height !== 1024) {
+    throw new Error(`Generated image for ${item.categoryName} / ${item.word} must be 1024x1024, found ${width}x${height}.`);
+  }
+
+  return { width, height };
 }
 
 async function generateImage(item, manifest) {
@@ -135,12 +185,21 @@ async function generateImage(item, manifest) {
     throw new Error('OpenAI image generation response has neither b64_json nor url.');
   }
 
+  const { width, height } = assertGeneratedImage(imageBuffer, item);
+
   const targetPath = path.join(rootDir, item.file);
   await mkdir(path.dirname(targetPath), { recursive: true });
   await writeFile(targetPath, imageBuffer);
 
   item.status = 'generated';
   item.generatedAt = new Date().toISOString();
+  item.source = generatedSource;
+  item.model = manifest.model;
+  item.width = width;
+  item.height = height;
+  item.outputFormat = manifest.output_format;
+  delete item.error;
+  delete item.failedAt;
 }
 
 function wait(ms) {
@@ -175,6 +234,7 @@ async function main() {
   await loadLocalEnv();
   const args = parseArgs(process.argv.slice(2));
   const manifest = await loadManifest();
+  assertManifestConfig(manifest);
   const items = selectItems(manifest, args);
 
   console.log(`Selected ${items.length} image(s).`);
@@ -185,9 +245,13 @@ async function main() {
     return;
   }
 
+  if (items.length > 0 && !process.env.OPENAI_API_KEY) {
+    throw new Error('OPENAI_API_KEY is not set. Refusing to modify image files or manifest.');
+  }
+
   for (const item of items) {
     const targetPath = path.join(rootDir, item.file);
-    if (!args.force && existsSync(targetPath)) {
+    if (!args.force && !args.onlyNonGptImage2 && existsSync(targetPath)) {
       item.status = 'generated';
       item.generatedAt = item.generatedAt || new Date().toISOString();
       console.log(`[skip] ${item.file}`);

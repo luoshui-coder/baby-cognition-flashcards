@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-16T02:56:55.198Z",
+  "generatedAt": "2026-05-31T15:46:45.310Z",
   "config": {
     "model": "mimo-v2.5-tts",
     "voice": "冰糖",
@@ -10,6 +10,18 @@
     "欢迎来到宝宝认知世界！": {
       "fingerprint": "5c125746ebc54cb4",
       "path": "/audio/5c125746ebc54cb4.wav"
+    },
+    "找一找": {
+      "fingerprint": "b3e0dfc961d5a5e1",
+      "path": "/audio/b3e0dfc961d5a5e1.wav"
+    },
+    "找到了": {
+      "fingerprint": "f0a090b27e5c96b1",
+      "path": "/audio/f0a090b27e5c96b1.wav"
+    },
+    "再看看": {
+      "fingerprint": "43b78dcbcc12db8e",
+      "path": "/audio/43b78dcbcc12db8e.wav"
     },
     "挖掘机": {
       "fingerprint": "890dade1a5c08537",
@@ -850,6 +862,806 @@
     "纸巾": {
       "fingerprint": "c2bed18a7932d9f2",
       "path": "/audio/c2bed18a7932d9f2.wav"
+    },
+    "拍拍手": {
+      "fingerprint": "5a9caa79544353e1",
+      "path": "/audio/5a9caa79544353e1.wav"
+    },
+    "挥挥手": {
+      "fingerprint": "d6f4f7a52084997b",
+      "path": "/audio/d6f4f7a52084997b.wav"
+    },
+    "刷牙": {
+      "fingerprint": "f3ed21864baa5a71",
+      "path": "/audio/f3ed21864baa5a71.wav"
+    },
+    "洗手": {
+      "fingerprint": "02b647dd5acf682d",
+      "path": "/audio/02b647dd5acf682d.wav"
+    },
+    "睡觉": {
+      "fingerprint": "a7f0012e6ad63682",
+      "path": "/audio/a7f0012e6ad63682.wav"
+    },
+    "走路": {
+      "fingerprint": "f1cb2628ce38584e",
+      "path": "/audio/f1cb2628ce38584e.wav"
+    },
+    "跑步": {
+      "fingerprint": "a6cb18f26ef123c8",
+      "path": "/audio/a6cb18f26ef123c8.wav"
+    },
+    "跳跳": {
+      "fingerprint": "bb578d870f89ad42",
+      "path": "/audio/bb578d870f89ad42.wav"
+    },
+    "拿东西": {
+      "fingerprint": "24d29eb36fac7a48",
+      "path": "/audio/24d29eb36fac7a48.wav"
+    },
+    "放东西": {
+      "fingerprint": "b0bec7ba2f6a65a4",
+      "path": "/audio/b0bec7ba2f6a65a4.wav"
+    },
+    "推一推": {
+      "fingerprint": "08bf7b2e1345dfa8",
+      "path": "/audio/08bf7b2e1345dfa8.wav"
+    },
+    "拉一拉": {
+      "fingerprint": "2251ad9ec4eee483",
+      "path": "/audio/2251ad9ec4eee483.wav"
+    },
+    "抱抱": {
+      "fingerprint": "df94888c6c8c9fda",
+      "path": "/audio/df94888c6c8c9fda.wav"
+    },
+    "喝水": {
+      "fingerprint": "c42959d53a707487",
+      "path": "/audio/c42959d53a707487.wav"
+    },
+    "吃饭": {
+      "fingerprint": "ccb1e03cca52313b",
+      "path": "/audio/ccb1e03cca52313b.wav"
+    },
+    "穿鞋": {
+      "fingerprint": "0d93dfc1309eb35b",
+      "path": "/audio/0d93dfc1309eb35b.wav"
+    },
+    "脱衣服": {
+      "fingerprint": "865d67417a414d3c",
+      "path": "/audio/865d67417a414d3c.wav"
+    },
+    "看书": {
+      "fingerprint": "143a75b38d7eedfd",
+      "path": "/audio/143a75b38d7eedfd.wav"
+    },
+    "收玩具": {
+      "fingerprint": "6e20211e48dca276",
+      "path": "/audio/6e20211e48dca276.wav"
+    },
+    "坐下": {
+      "fingerprint": "bece23b85f790b1c",
+      "path": "/audio/bece23b85f790b1c.wav"
+    },
+    "开心": {
+      "fingerprint": "44a087535ee1ef56",
+      "path": "/audio/44a087535ee1ef56.wav"
+    },
+    "难过": {
+      "fingerprint": "1f40cac564fa7a5f",
+      "path": "/audio/1f40cac564fa7a5f.wav"
+    },
+    "生气": {
+      "fingerprint": "fa238442f47b4865",
+      "path": "/audio/fa238442f47b4865.wav"
+    },
+    "惊讶": {
+      "fingerprint": "652a88b26bde87dc",
+      "path": "/audio/652a88b26bde87dc.wav"
+    },
+    "困了": {
+      "fingerprint": "9f1a385309fac4e5",
+      "path": "/audio/9f1a385309fac4e5.wav"
+    },
+    "害怕": {
+      "fingerprint": "9b89f0d7ba8e18b3",
+      "path": "/audio/9b89f0d7ba8e18b3.wav"
+    },
+    "疼了": {
+      "fingerprint": "3ab10e7577b9f51f",
+      "path": "/audio/3ab10e7577b9f51f.wav"
+    },
+    "累了": {
+      "fingerprint": "b8e6b05e101a9a23",
+      "path": "/audio/b8e6b05e101a9a23.wav"
+    },
+    "喜欢": {
+      "fingerprint": "816b8d2fb4fc878f",
+      "path": "/audio/816b8d2fb4fc878f.wav"
+    },
+    "不喜欢": {
+      "fingerprint": "3a2ffca9ce062b99",
+      "path": "/audio/3a2ffca9ce062b99.wav"
+    },
+    "想要": {
+      "fingerprint": "d58a6552f30aad80",
+      "path": "/audio/d58a6552f30aad80.wav"
+    },
+    "不要": {
+      "fingerprint": "6964553933b68315",
+      "path": "/audio/6964553933b68315.wav"
+    },
+    "哭了": {
+      "fingerprint": "f8dd011dba3d8ec5",
+      "path": "/audio/f8dd011dba3d8ec5.wav"
+    },
+    "笑了": {
+      "fingerprint": "2ca3bf76a7ebb022",
+      "path": "/audio/2ca3bf76a7ebb022.wav"
+    },
+    "害羞": {
+      "fingerprint": "e60e5a6c6e3c4625",
+      "path": "/audio/e60e5a6c6e3c4625.wav"
+    },
+    "着急": {
+      "fingerprint": "7cda9f1db7c03cde",
+      "path": "/audio/7cda9f1db7c03cde.wav"
+    },
+    "安静": {
+      "fingerprint": "1e4e9c9918fe4966",
+      "path": "/audio/1e4e9c9918fe4966.wav"
+    },
+    "勇敢": {
+      "fingerprint": "9eec93a4c0d78e90",
+      "path": "/audio/9eec93a4c0d78e90.wav"
+    },
+    "舒服": {
+      "fingerprint": "61fe8b55e522eb7f",
+      "path": "/audio/61fe8b55e522eb7f.wav"
+    },
+    "不舒服": {
+      "fingerprint": "a3175455af2b4647",
+      "path": "/audio/a3175455af2b4647.wav"
+    },
+    "红色": {
+      "fingerprint": "09f24f899d8b53f6",
+      "path": "/audio/09f24f899d8b53f6.wav"
+    },
+    "黄色": {
+      "fingerprint": "0ee6b56a5aec0b7d",
+      "path": "/audio/0ee6b56a5aec0b7d.wav"
+    },
+    "蓝色": {
+      "fingerprint": "7d9f27f2555d0fd1",
+      "path": "/audio/7d9f27f2555d0fd1.wav"
+    },
+    "绿色": {
+      "fingerprint": "f375b1b11cfc1313",
+      "path": "/audio/f375b1b11cfc1313.wav"
+    },
+    "黑色": {
+      "fingerprint": "8064a8de07d54dbe",
+      "path": "/audio/8064a8de07d54dbe.wav"
+    },
+    "白色": {
+      "fingerprint": "6a10de35bd54ba9b",
+      "path": "/audio/6a10de35bd54ba9b.wav"
+    },
+    "紫色": {
+      "fingerprint": "6e10547d55d7e11e",
+      "path": "/audio/6e10547d55d7e11e.wav"
+    },
+    "粉色": {
+      "fingerprint": "8f3d03a48dc97d55",
+      "path": "/audio/8f3d03a48dc97d55.wav"
+    },
+    "橙色": {
+      "fingerprint": "67c4044525cd2597",
+      "path": "/audio/67c4044525cd2597.wav"
+    },
+    "灰色": {
+      "fingerprint": "9be0cf8358b0b343",
+      "path": "/audio/9be0cf8358b0b343.wav"
+    },
+    "棕色": {
+      "fingerprint": "e3b97a4fa82e4f1f",
+      "path": "/audio/e3b97a4fa82e4f1f.wav"
+    },
+    "金色": {
+      "fingerprint": "233f237540213f60",
+      "path": "/audio/233f237540213f60.wav"
+    },
+    "银色": {
+      "fingerprint": "590d3665fb1262f8",
+      "path": "/audio/590d3665fb1262f8.wav"
+    },
+    "彩色": {
+      "fingerprint": "95ad593dcfac6cce",
+      "path": "/audio/95ad593dcfac6cce.wav"
+    },
+    "天蓝色": {
+      "fingerprint": "e49c1b8b11ad1856",
+      "path": "/audio/e49c1b8b11ad1856.wav"
+    },
+    "深蓝色": {
+      "fingerprint": "038b849953766fa3",
+      "path": "/audio/038b849953766fa3.wav"
+    },
+    "草绿色": {
+      "fingerprint": "f8a63fa880aa9922",
+      "path": "/audio/f8a63fa880aa9922.wav"
+    },
+    "米白色": {
+      "fingerprint": "6d0a774cfa1ac047",
+      "path": "/audio/6d0a774cfa1ac047.wav"
+    },
+    "浅绿色": {
+      "fingerprint": "521185eb41c21679",
+      "path": "/audio/521185eb41c21679.wav"
+    },
+    "亮色": {
+      "fingerprint": "e119f2148f5b4ce6",
+      "path": "/audio/e119f2148f5b4ce6.wav"
+    },
+    "圆形": {
+      "fingerprint": "f62a8cd2b3921fbc",
+      "path": "/audio/f62a8cd2b3921fbc.wav"
+    },
+    "方形": {
+      "fingerprint": "461677eb02756091",
+      "path": "/audio/461677eb02756091.wav"
+    },
+    "三角形": {
+      "fingerprint": "ae0e59c2e01cdd7f",
+      "path": "/audio/ae0e59c2e01cdd7f.wav"
+    },
+    "星形": {
+      "fingerprint": "d8e631e916246e9a",
+      "path": "/audio/d8e631e916246e9a.wav"
+    },
+    "心形": {
+      "fingerprint": "cf55f76ff37b2f7e",
+      "path": "/audio/cf55f76ff37b2f7e.wav"
+    },
+    "长方形": {
+      "fingerprint": "4e88431146d7ddef",
+      "path": "/audio/4e88431146d7ddef.wav"
+    },
+    "椭圆形": {
+      "fingerprint": "afe6800e3b127085",
+      "path": "/audio/afe6800e3b127085.wav"
+    },
+    "菱形": {
+      "fingerprint": "32fe93a028e55ff6",
+      "path": "/audio/32fe93a028e55ff6.wav"
+    },
+    "半圆形": {
+      "fingerprint": "2f9313f4ed078b2b",
+      "path": "/audio/2f9313f4ed078b2b.wav"
+    },
+    "月牙形": {
+      "fingerprint": "1ab8e1b4c7650d19",
+      "path": "/audio/1ab8e1b4c7650d19.wav"
+    },
+    "球形": {
+      "fingerprint": "f406310044f34b9a",
+      "path": "/audio/f406310044f34b9a.wav"
+    },
+    "圆柱形": {
+      "fingerprint": "96660c2577f35d00",
+      "path": "/audio/96660c2577f35d00.wav"
+    },
+    "立方体": {
+      "fingerprint": "7d4cdd398bb1940c",
+      "path": "/audio/7d4cdd398bb1940c.wav"
+    },
+    "圆锥体": {
+      "fingerprint": "7379e5e031fcf635",
+      "path": "/audio/7379e5e031fcf635.wav"
+    },
+    "十字形": {
+      "fingerprint": "f977f09c4a36fe9f",
+      "path": "/audio/f977f09c4a36fe9f.wav"
+    },
+    "箭头形": {
+      "fingerprint": "3f4630fdad3bd5f1",
+      "path": "/audio/3f4630fdad3bd5f1.wav"
+    },
+    "水滴形": {
+      "fingerprint": "31d4c544c9c32c30",
+      "path": "/audio/31d4c544c9c32c30.wav"
+    },
+    "花朵形": {
+      "fingerprint": "79a26d51c58486de",
+      "path": "/audio/79a26d51c58486de.wav"
+    },
+    "扇形": {
+      "fingerprint": "8d0b4f2b38c2adb6",
+      "path": "/audio/8d0b4f2b38c2adb6.wav"
+    },
+    "环形": {
+      "fingerprint": "8f16771fdb932388",
+      "path": "/audio/8f16771fdb932388.wav"
+    },
+    "上面": {
+      "fingerprint": "40f254581f7c24a9",
+      "path": "/audio/40f254581f7c24a9.wav"
+    },
+    "下面": {
+      "fingerprint": "d0efaf5291724ac0",
+      "path": "/audio/d0efaf5291724ac0.wav"
+    },
+    "里面": {
+      "fingerprint": "6423ce422e5d8614",
+      "path": "/audio/6423ce422e5d8614.wav"
+    },
+    "外面": {
+      "fingerprint": "ae1aff1896342567",
+      "path": "/audio/ae1aff1896342567.wav"
+    },
+    "前面": {
+      "fingerprint": "bc4f46e87cfed764",
+      "path": "/audio/bc4f46e87cfed764.wav"
+    },
+    "后面": {
+      "fingerprint": "59215e5405e5151a",
+      "path": "/audio/59215e5405e5151a.wav"
+    },
+    "旁边": {
+      "fingerprint": "a5bd64d54676184f",
+      "path": "/audio/a5bd64d54676184f.wav"
+    },
+    "中间": {
+      "fingerprint": "a16ec883f55b0402",
+      "path": "/audio/a16ec883f55b0402.wav"
+    },
+    "左边": {
+      "fingerprint": "4ec8ef53efb8bdf1",
+      "path": "/audio/4ec8ef53efb8bdf1.wav"
+    },
+    "右边": {
+      "fingerprint": "628b1e1af521f1d1",
+      "path": "/audio/628b1e1af521f1d1.wav"
+    },
+    "远处": {
+      "fingerprint": "ea431046b02b7dbb",
+      "path": "/audio/ea431046b02b7dbb.wav"
+    },
+    "近处": {
+      "fingerprint": "2d3aae06b48ac011",
+      "path": "/audio/2d3aae06b48ac011.wav"
+    },
+    "高处": {
+      "fingerprint": "c7c026c8a45db0dd",
+      "path": "/audio/c7c026c8a45db0dd.wav"
+    },
+    "低处": {
+      "fingerprint": "44ee7553d20fffea",
+      "path": "/audio/44ee7553d20fffea.wav"
+    },
+    "角落": {
+      "fingerprint": "d217deb1fd8ad0e8",
+      "path": "/audio/d217deb1fd8ad0e8.wav"
+    },
+    "大的": {
+      "fingerprint": "585a3fb58f67e059",
+      "path": "/audio/585a3fb58f67e059.wav"
+    },
+    "小的": {
+      "fingerprint": "d57f74ed0d885cf7",
+      "path": "/audio/d57f74ed0d885cf7.wav"
+    },
+    "多的": {
+      "fingerprint": "1e41ff70d7daf959",
+      "path": "/audio/1e41ff70d7daf959.wav"
+    },
+    "少的": {
+      "fingerprint": "348338c0f45da930",
+      "path": "/audio/348338c0f45da930.wav"
+    },
+    "高的": {
+      "fingerprint": "8b49fb5c5fdcc35d",
+      "path": "/audio/8b49fb5c5fdcc35d.wav"
+    },
+    "矮的": {
+      "fingerprint": "53f3c249ff3a3ac0",
+      "path": "/audio/53f3c249ff3a3ac0.wav"
+    },
+    "长的": {
+      "fingerprint": "453854944ad8f6f3",
+      "path": "/audio/453854944ad8f6f3.wav"
+    },
+    "短的": {
+      "fingerprint": "c940ba0977f8f074",
+      "path": "/audio/c940ba0977f8f074.wav"
+    },
+    "快的": {
+      "fingerprint": "5c95d5c9832a4363",
+      "path": "/audio/5c95d5c9832a4363.wav"
+    },
+    "慢的": {
+      "fingerprint": "0a18445c047e25e5",
+      "path": "/audio/0a18445c047e25e5.wav"
+    },
+    "轻的": {
+      "fingerprint": "59c606c715b45b17",
+      "path": "/audio/59c606c715b45b17.wav"
+    },
+    "重的": {
+      "fingerprint": "cac4aa288d003730",
+      "path": "/audio/cac4aa288d003730.wav"
+    },
+    "满的": {
+      "fingerprint": "2200797a8d8631cb",
+      "path": "/audio/2200797a8d8631cb.wav"
+    },
+    "空的": {
+      "fingerprint": "14be35a7bc2821c3",
+      "path": "/audio/14be35a7bc2821c3.wav"
+    },
+    "一样的": {
+      "fingerprint": "1492eeb6eaa89ff1",
+      "path": "/audio/1492eeb6eaa89ff1.wav"
+    },
+    "打开": {
+      "fingerprint": "059cb723316abc5c",
+      "path": "/audio/059cb723316abc5c.wav"
+    },
+    "关上": {
+      "fingerprint": "d2c041b0206e44aa",
+      "path": "/audio/d2c041b0206e44aa.wav"
+    },
+    "干的": {
+      "fingerprint": "997c69efd926667d",
+      "path": "/audio/997c69efd926667d.wav"
+    },
+    "湿的": {
+      "fingerprint": "842f39f605419a7b",
+      "path": "/audio/842f39f605419a7b.wav"
+    },
+    "冷的": {
+      "fingerprint": "c892617051204107",
+      "path": "/audio/c892617051204107.wav"
+    },
+    "热的": {
+      "fingerprint": "3dff691b8ee2417e",
+      "path": "/audio/3dff691b8ee2417e.wav"
+    },
+    "干净": {
+      "fingerprint": "a45f1aca9e5cd022",
+      "path": "/audio/a45f1aca9e5cd022.wav"
+    },
+    "脏了": {
+      "fingerprint": "a854fee997c56199",
+      "path": "/audio/a854fee997c56199.wav"
+    },
+    "亮的": {
+      "fingerprint": "f6c30e0e9a790f91",
+      "path": "/audio/f6c30e0e9a790f91.wav"
+    },
+    "暗的": {
+      "fingerprint": "08c01c648a26a5d2",
+      "path": "/audio/08c01c648a26a5d2.wav"
+    },
+    "新的": {
+      "fingerprint": "491504808c03213c",
+      "path": "/audio/491504808c03213c.wav"
+    },
+    "旧的": {
+      "fingerprint": "984c150d7ad580e4",
+      "path": "/audio/984c150d7ad580e4.wav"
+    },
+    "软软的": {
+      "fingerprint": "b45572590b407fa4",
+      "path": "/audio/b45572590b407fa4.wav"
+    },
+    "硬硬的": {
+      "fingerprint": "02991f63a218cd1d",
+      "path": "/audio/02991f63a218cd1d.wav"
+    },
+    "香的": {
+      "fingerprint": "ff2fd5773756936e",
+      "path": "/audio/ff2fd5773756936e.wav"
+    },
+    "汪汪": {
+      "fingerprint": "10193d3cc687efc7",
+      "path": "/audio/10193d3cc687efc7.wav"
+    },
+    "喵喵": {
+      "fingerprint": "d955bb7c69e96e51",
+      "path": "/audio/d955bb7c69e96e51.wav"
+    },
+    "咩咩": {
+      "fingerprint": "84043f02f31c7e66",
+      "path": "/audio/84043f02f31c7e66.wav"
+    },
+    "哞哞": {
+      "fingerprint": "2b686cea345a2b6e",
+      "path": "/audio/2b686cea345a2b6e.wav"
+    },
+    "嘎嘎": {
+      "fingerprint": "c586f17eddffef9d",
+      "path": "/audio/c586f17eddffef9d.wav"
+    },
+    "叽叽": {
+      "fingerprint": "ba09d75ccdc71f31",
+      "path": "/audio/ba09d75ccdc71f31.wav"
+    },
+    "滴滴": {
+      "fingerprint": "9cdb5998927dae1e",
+      "path": "/audio/9cdb5998927dae1e.wav"
+    },
+    "叮咚": {
+      "fingerprint": "f4e5b6a8da9b0be4",
+      "path": "/audio/f4e5b6a8da9b0be4.wav"
+    },
+    "哗啦": {
+      "fingerprint": "562247a310e41be6",
+      "path": "/audio/562247a310e41be6.wav"
+    },
+    "咚咚": {
+      "fingerprint": "b4b721afd06db2a4",
+      "path": "/audio/b4b721afd06db2a4.wav"
+    },
+    "呼呼": {
+      "fingerprint": "58f042eea97b39b8",
+      "path": "/audio/58f042eea97b39b8.wav"
+    },
+    "轰隆": {
+      "fingerprint": "f452251754577981",
+      "path": "/audio/f452251754577981.wav"
+    },
+    "沙沙": {
+      "fingerprint": "8b691e59713b13c1",
+      "path": "/audio/8b691e59713b13c1.wav"
+    },
+    "铃声": {
+      "fingerprint": "c87986d9f5b0cc01",
+      "path": "/audio/c87986d9f5b0cc01.wav"
+    },
+    "鼓声": {
+      "fingerprint": "0bb4c1b4de70f680",
+      "path": "/audio/0bb4c1b4de70f680.wav"
+    },
+    "尾巴": {
+      "fingerprint": "3ebb0ad24b61d7b4",
+      "path": "/audio/3ebb0ad24b61d7b4.wav"
+    },
+    "翅膀": {
+      "fingerprint": "1b63163021b48dd9",
+      "path": "/audio/1b63163021b48dd9.wav"
+    },
+    "爪子": {
+      "fingerprint": "84daef3a4a0c97fc",
+      "path": "/audio/84daef3a4a0c97fc.wav"
+    },
+    "角": {
+      "fingerprint": "afe69b4db45cb343",
+      "path": "/audio/afe69b4db45cb343.wav"
+    },
+    "鱼鳍": {
+      "fingerprint": "e9fb6edce36040e5",
+      "path": "/audio/e9fb6edce36040e5.wav"
+    },
+    "鳞片": {
+      "fingerprint": "72c22a726821833d",
+      "path": "/audio/72c22a726821833d.wav"
+    },
+    "羽毛": {
+      "fingerprint": "3cf7e65d276cb990",
+      "path": "/audio/3cf7e65d276cb990.wav"
+    },
+    "斑点": {
+      "fingerprint": "c9670d7b20614d35",
+      "path": "/audio/c9670d7b20614d35.wav"
+    },
+    "条纹": {
+      "fingerprint": "6f97afcf14a48a19",
+      "path": "/audio/6f97afcf14a48a19.wav"
+    },
+    "贝壳": {
+      "fingerprint": "c52dc2ee6cc0ff71",
+      "path": "/audio/c52dc2ee6cc0ff71.wav"
+    },
+    "鸟窝": {
+      "fingerprint": "ef1e9f4b357514b1",
+      "path": "/audio/ef1e9f4b357514b1.wav"
+    },
+    "象鼻": {
+      "fingerprint": "607b86ec02bb1074",
+      "path": "/audio/607b86ec02bb1074.wav"
+    },
+    "长耳朵": {
+      "fingerprint": "aabff60587a2ebc6",
+      "path": "/audio/aabff60587a2ebc6.wav"
+    },
+    "硬壳": {
+      "fingerprint": "bd0edf893e321516",
+      "path": "/audio/bd0edf893e321516.wav"
+    },
+    "脚印": {
+      "fingerprint": "dca5a9f406f306c3",
+      "path": "/audio/dca5a9f406f306c3.wav"
+    },
+    "停车场": {
+      "fingerprint": "41a1b2a862d22afa",
+      "path": "/audio/41a1b2a862d22afa.wav"
+    },
+    "车站": {
+      "fingerprint": "2558e364c9ec254c",
+      "path": "/audio/2558e364c9ec254c.wav"
+    },
+    "机场": {
+      "fingerprint": "8a99b6cfcae2f1b7",
+      "path": "/audio/8a99b6cfcae2f1b7.wav"
+    },
+    "港口": {
+      "fingerprint": "5570dc3939ec519e",
+      "path": "/audio/5570dc3939ec519e.wav"
+    },
+    "马路": {
+      "fingerprint": "ab3335c24b014eff",
+      "path": "/audio/ab3335c24b014eff.wav"
+    },
+    "斑马线": {
+      "fingerprint": "0d3d6965f608dd29",
+      "path": "/audio/0d3d6965f608dd29.wav"
+    },
+    "红绿灯": {
+      "fingerprint": "5691352478b1a05c",
+      "path": "/audio/5691352478b1a05c.wav"
+    },
+    "车轮": {
+      "fingerprint": "2ddbb1beb0b9e16f",
+      "path": "/audio/2ddbb1beb0b9e16f.wav"
+    },
+    "方向盘": {
+      "fingerprint": "2826b9670f37a440",
+      "path": "/audio/2826b9670f37a440.wav"
+    },
+    "安全带": {
+      "fingerprint": "d94b5ca76019350f",
+      "path": "/audio/d94b5ca76019350f.wav"
+    },
+    "车门": {
+      "fingerprint": "948b8862761da99e",
+      "path": "/audio/948b8862761da99e.wav"
+    },
+    "车窗": {
+      "fingerprint": "b240a3786ca0a948",
+      "path": "/audio/b240a3786ca0a948.wav"
+    },
+    "加油站": {
+      "fingerprint": "d981b617d7dc5dbf",
+      "path": "/audio/d981b617d7dc5dbf.wav"
+    },
+    "站台": {
+      "fingerprint": "ed6503ca39bd6cf1",
+      "path": "/audio/ed6503ca39bd6cf1.wav"
+    },
+    "隧道": {
+      "fingerprint": "eb7540e79cbc1380",
+      "path": "/audio/eb7540e79cbc1380.wav"
+    },
+    "起床": {
+      "fingerprint": "80806e700ab04d94",
+      "path": "/audio/80806e700ab04d94.wav"
+    },
+    "洗脸": {
+      "fingerprint": "39978691613e2632",
+      "path": "/audio/39978691613e2632.wav"
+    },
+    "吃早餐": {
+      "fingerprint": "2b11f4fced559c61",
+      "path": "/audio/2b11f4fced559c61.wav"
+    },
+    "喝奶": {
+      "fingerprint": "6046476b51503931",
+      "path": "/audio/6046476b51503931.wav"
+    },
+    "玩积木": {
+      "fingerprint": "850b78ccd909dc4e",
+      "path": "/audio/850b78ccd909dc4e.wav"
+    },
+    "画画": {
+      "fingerprint": "59a0f60044461141",
+      "path": "/audio/59a0f60044461141.wav"
+    },
+    "讲故事": {
+      "fingerprint": "b69c86e7ba723d4b",
+      "path": "/audio/b69c86e7ba723d4b.wav"
+    },
+    "洗澡": {
+      "fingerprint": "bb892c174374b26d",
+      "path": "/audio/bb892c174374b26d.wav"
+    },
+    "上厕所": {
+      "fingerprint": "11d578077bdfa76d",
+      "path": "/audio/11d578077bdfa76d.wav"
+    },
+    "散步": {
+      "fingerprint": "810c6aafe098c31c",
+      "path": "/audio/810c6aafe098c31c.wav"
+    },
+    "排队": {
+      "fingerprint": "fbdc2ad78f9161e4",
+      "path": "/audio/fbdc2ad78f9161e4.wav"
+    },
+    "分享": {
+      "fingerprint": "90eec1a9ce4806f6",
+      "path": "/audio/90eec1a9ce4806f6.wav"
+    },
+    "等一等": {
+      "fingerprint": "a8381a5732a34117",
+      "path": "/audio/a8381a5732a34117.wav"
+    },
+    "说谢谢": {
+      "fingerprint": "9a2aeb8b522169dc",
+      "path": "/audio/9a2aeb8b522169dc.wav"
+    },
+    "说再见": {
+      "fingerprint": "2483130b5dae7eae",
+      "path": "/audio/2483130b5dae7eae.wav"
+    },
+    "春天": {
+      "fingerprint": "88ab2d152adbc13c",
+      "path": "/audio/88ab2d152adbc13c.wav"
+    },
+    "夏天": {
+      "fingerprint": "4fc66ca7610a9ccf",
+      "path": "/audio/4fc66ca7610a9ccf.wav"
+    },
+    "秋天": {
+      "fingerprint": "6600facb453d495d",
+      "path": "/audio/6600facb453d495d.wav"
+    },
+    "冬天": {
+      "fingerprint": "a8d63226790a9abf",
+      "path": "/audio/a8d63226790a9abf.wav"
+    },
+    "晴天": {
+      "fingerprint": "5870355806affbfc",
+      "path": "/audio/5870355806affbfc.wav"
+    },
+    "阴天": {
+      "fingerprint": "fb6683f638269c80",
+      "path": "/audio/fb6683f638269c80.wav"
+    },
+    "雨天": {
+      "fingerprint": "bc11a7d84cdb9ccc",
+      "path": "/audio/bc11a7d84cdb9ccc.wav"
+    },
+    "雪天": {
+      "fingerprint": "fbe96396d2798235",
+      "path": "/audio/fbe96396d2798235.wav"
+    },
+    "大风": {
+      "fingerprint": "a84352cbaeae6292",
+      "path": "/audio/a84352cbaeae6292.wav"
+    },
+    "雷声": {
+      "fingerprint": "abf572ea44c6c557",
+      "path": "/audio/abf572ea44c6c557.wav"
+    },
+    "闪电": {
+      "fingerprint": "80157b8d270ecfb7",
+      "path": "/audio/80157b8d270ecfb7.wav"
+    },
+    "雾天": {
+      "fingerprint": "4fccf878aebac5f5",
+      "path": "/audio/4fccf878aebac5f5.wav"
+    },
+    "露珠": {
+      "fingerprint": "d1bc15234f245d1d",
+      "path": "/audio/d1bc15234f245d1d.wav"
+    },
+    "冰块": {
+      "fingerprint": "47cde75ca1b5b02f",
+      "path": "/audio/47cde75ca1b5b02f.wav"
+    },
+    "落叶": {
+      "fingerprint": "d399960866103019",
+      "path": "/audio/d399960866103019.wav"
     }
   }
 }

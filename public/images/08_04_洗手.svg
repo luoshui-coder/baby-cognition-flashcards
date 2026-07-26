@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" rx="180" fill="#EEF9FF"/>
+  <circle cx="220" cy="226" r="54" fill="#8DDBFF" opacity="0.82"/>
+  <circle cx="812" cy="198" r="40" fill="#FFD76A" opacity="0.78"/>
+  <text x="512" y="540" text-anchor="middle" font-size="270">🫧</text>
+  <text x="512" y="740" text-anchor="middle" font-size="220">👐</text>
+</svg>
